@@ -1,0 +1,157 @@
+{
+  "eval_metrics": {
+    "forbidden": {
+      "auc": 0.9965002603112165,
+      "f1": 0.9218106995884774,
+      "precision": 0.896,
+      "recall": 0.9491525423728814
+    },
+    "toxic": {
+      "auc": 0.9859802195526097,
+      "f1": 0.8803088803088803,
+      "precision": 0.926829268292683,
+      "recall": 0.8382352941176471
+    },
+    "pregnancy": {
+      "auc": 1.0,
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "risk_score": {
+      "mse": 0.0129355531224856,
+      "r2": 0.8821568709321076
+    }
+  },
+  "feature_importance": [
+    {
+      "rank": 1,
+      "feature": "is_pregnant",
+      "description": "是否妊娠",
+      "importance": 0.164611
+    },
+    {
+      "rank": 2,
+      "feature": "forbidden_pairs",
+      "description": "配伍禁忌对数",
+      "importance": 0.064483
+    },
+    {
+      "rank": 3,
+      "feature": "shared_organ_n",
+      "description": "共损靶器官组合数",
+      "importance": 0.042986
+    },
+    {
+      "rank": 4,
+      "feature": "max_dose",
+      "description": "最大单药剂量(g)",
+      "importance": 0.029426
+    },
+    {
+      "rank": 5,
+      "feature": "max_forbidden_n",
+      "description": "最多禁忌数(图特征)",
+      "importance": 0.000971
+    },
+    {
+      "rank": 6,
+      "feature": "mean_tgt_nerve",
+      "description": "mean_tgt_nerve",
+      "importance": 0.000799
+    },
+    {
+      "rank": 7,
+      "feature": "mean_out_deg",
+      "description": "mean_out_deg",
+      "importance": 0.000676
+    },
+    {
+      "rank": 8,
+      "feature": "total_dose",
+      "description": "处方总剂量(g)",
+      "importance": 0.00047
+    },
+    {
+      "rank": 9,
+      "feature": "mean_dose",
+      "description": "平均剂量(g)",
+      "importance": 0.000254
+    },
+    {
+      "rank": 10,
+      "feature": "max_toxin_n",
+      "description": "最多毒素数(图特征)",
+      "importance": 0.000211
+    },
+    {
+      "rank": 11,
+      "feature": "mean_forbidden_n",
+      "description": "mean_forbidden_n",
+      "importance": 0.000206
+    },
+    {
+      "rank": 12,
+      "feature": "max_pagerank",
+      "description": "最大PageRank(图特征)",
+      "importance": 0.000202
+    },
+    {
+      "rank": 13,
+      "feature": "mean_in_deg",
+      "description": "mean_in_deg",
+      "importance": 0.000187
+    },
+    {
+      "rank": 14,
+      "feature": "preg_herb_n",
+      "description": "妊娠禁忌药材数",
+      "importance": 0.000161
+    },
+    {
+      "rank": 15,
+      "feature": "mean_crosses_placenta",
+      "description": "mean_crosses_placenta",
+      "importance": 9.9e-05
+    },
+    {
+      "rank": 16,
+      "feature": "mean_tgt_heart",
+      "description": "mean_tgt_heart",
+      "importance": 8.9e-05
+    },
+    {
+      "rank": 17,
+      "feature": "mean_tgt_liver",
+      "description": "mean_tgt_liver",
+      "importance": 8.4e-05
+    },
+    {
+      "rank": 18,
+      "feature": "mean_pagerank",
+      "description": "mean_pagerank",
+      "importance": 8.1e-05
+    },
+    {
+      "rank": 19,
+      "feature": "max_preg_unsafe",
+      "description": "max_preg_unsafe",
+      "importance": 7.8e-05
+    },
+    {
+      "rank": 20,
+      "feature": "max_in_deg",
+      "description": "max_in_deg",
+      "importance": 7.1e-05
+    }
+  ],
+  "dataset_size": 3516,
+  "feature_dim": 42,
+  "model_arch": "HistGradientBoosting (MultiTask GBDT)",
+  "tasks": [
+    "has_forbidden",
+    "has_toxic",
+    "has_pregnancy",
+    "risk_score"
+  ]
+}

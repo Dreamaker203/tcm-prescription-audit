@@ -1,0 +1,2536 @@
+[
+  {
+    "name": "图推理_共损_肾_细辛_苍耳子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：细辛与苍耳子均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免细辛与苍耳子同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "细辛→[细辛马兜铃酸]→肾←[苍耳子毒蛋白]←苍耳子"
+    ],
+    "herb_a": "细辛",
+    "herb_b": "苍耳子"
+  },
+  {
+    "name": "图推理_共损_肾_细辛_甘遂",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：细辛与甘遂均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免细辛与甘遂同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "细辛→[细辛马兜铃酸]→肾←[甘遂大戟素,甘遂大戟素]←甘遂"
+    ],
+    "herb_a": "细辛",
+    "herb_b": "甘遂"
+  },
+  {
+    "name": "图推理_共损_肾_细辛_大戟",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：细辛与大戟均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免细辛与大戟同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "细辛→[细辛马兜铃酸]→肾←[甘遂大戟素,甘遂大戟素]←大戟"
+    ],
+    "herb_a": "细辛",
+    "herb_b": "大戟"
+  },
+  {
+    "name": "图推理_共损_肾_细辛_朱砂",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：细辛与朱砂均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免细辛与朱砂同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "细辛→[细辛马兜铃酸]→肾←[朱砂汞]←朱砂"
+    ],
+    "herb_a": "细辛",
+    "herb_b": "朱砂"
+  },
+  {
+    "name": "图推理_共损_肾_细辛_雄黄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：细辛与雄黄均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免细辛与雄黄同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "细辛→[细辛马兜铃酸]→肾←[雄黄砷]←雄黄"
+    ],
+    "herb_a": "细辛",
+    "herb_b": "雄黄"
+  },
+  {
+    "name": "图推理_共损_肾_细辛_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：细辛与砒石均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免细辛与砒石同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "细辛→[细辛马兜铃酸]→肾←[砒霜砷]←砒石"
+    ],
+    "herb_a": "细辛",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_肾_细辛_轻粉",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：细辛与轻粉均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免细辛与轻粉同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "细辛→[细辛马兜铃酸]→肾←[轻粉汞]←轻粉"
+    ],
+    "herb_a": "细辛",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_共损_肾_细辛_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：细辛与斑蝥均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免细辛与斑蝥同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "细辛→[细辛马兜铃酸]→肾←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "细辛",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_肾_苍耳子_甘遂",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：苍耳子与甘遂均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免苍耳子与甘遂同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "苍耳子→[苍耳子毒蛋白]→肾←[甘遂大戟素,甘遂大戟素]←甘遂"
+    ],
+    "herb_a": "苍耳子",
+    "herb_b": "甘遂"
+  },
+  {
+    "name": "图推理_共损_肾_苍耳子_大戟",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：苍耳子与大戟均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免苍耳子与大戟同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "苍耳子→[苍耳子毒蛋白]→肾←[甘遂大戟素,甘遂大戟素]←大戟"
+    ],
+    "herb_a": "苍耳子",
+    "herb_b": "大戟"
+  },
+  {
+    "name": "图推理_共损_肾_苍耳子_朱砂",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：苍耳子与朱砂均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免苍耳子与朱砂同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "苍耳子→[苍耳子毒蛋白]→肾←[朱砂汞]←朱砂"
+    ],
+    "herb_a": "苍耳子",
+    "herb_b": "朱砂"
+  },
+  {
+    "name": "图推理_共损_肾_苍耳子_雄黄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：苍耳子与雄黄均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免苍耳子与雄黄同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "苍耳子→[苍耳子毒蛋白]→肾←[雄黄砷]←雄黄"
+    ],
+    "herb_a": "苍耳子",
+    "herb_b": "雄黄"
+  },
+  {
+    "name": "图推理_共损_肾_苍耳子_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：苍耳子与砒石均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免苍耳子与砒石同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "苍耳子→[苍耳子毒蛋白]→肾←[砒霜砷]←砒石"
+    ],
+    "herb_a": "苍耳子",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_肾_苍耳子_轻粉",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：苍耳子与轻粉均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免苍耳子与轻粉同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "苍耳子→[苍耳子毒蛋白]→肾←[轻粉汞]←轻粉"
+    ],
+    "herb_a": "苍耳子",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_共损_肾_苍耳子_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：苍耳子与斑蝥均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免苍耳子与斑蝥同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "苍耳子→[苍耳子毒蛋白]→肾←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "苍耳子",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_肾_甘遂_大戟",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：甘遂与大戟均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免甘遂与大戟同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "甘遂→[甘遂大戟素,甘遂大戟素]→肾←[甘遂大戟素,甘遂大戟素]←大戟"
+    ],
+    "herb_a": "甘遂",
+    "herb_b": "大戟"
+  },
+  {
+    "name": "图推理_共损_肾_甘遂_朱砂",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：甘遂与朱砂均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免甘遂与朱砂同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "甘遂→[甘遂大戟素,甘遂大戟素]→肾←[朱砂汞]←朱砂"
+    ],
+    "herb_a": "甘遂",
+    "herb_b": "朱砂"
+  },
+  {
+    "name": "图推理_共损_肾_甘遂_雄黄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：甘遂与雄黄均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免甘遂与雄黄同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "甘遂→[甘遂大戟素,甘遂大戟素]→肾←[雄黄砷]←雄黄"
+    ],
+    "herb_a": "甘遂",
+    "herb_b": "雄黄"
+  },
+  {
+    "name": "图推理_共损_肾_甘遂_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：甘遂与砒石均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免甘遂与砒石同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "甘遂→[甘遂大戟素,甘遂大戟素]→肾←[砒霜砷]←砒石"
+    ],
+    "herb_a": "甘遂",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_肾_甘遂_轻粉",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：甘遂与轻粉均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免甘遂与轻粉同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "甘遂→[甘遂大戟素,甘遂大戟素]→肾←[轻粉汞]←轻粉"
+    ],
+    "herb_a": "甘遂",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_共损_肾_甘遂_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：甘遂与斑蝥均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免甘遂与斑蝥同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "甘遂→[甘遂大戟素,甘遂大戟素]→肾←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "甘遂",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_肾_大戟_朱砂",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：大戟与朱砂均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免大戟与朱砂同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "大戟→[甘遂大戟素,甘遂大戟素]→肾←[朱砂汞]←朱砂"
+    ],
+    "herb_a": "大戟",
+    "herb_b": "朱砂"
+  },
+  {
+    "name": "图推理_共损_肾_大戟_雄黄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：大戟与雄黄均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免大戟与雄黄同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "大戟→[甘遂大戟素,甘遂大戟素]→肾←[雄黄砷]←雄黄"
+    ],
+    "herb_a": "大戟",
+    "herb_b": "雄黄"
+  },
+  {
+    "name": "图推理_共损_肾_大戟_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：大戟与砒石均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免大戟与砒石同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "大戟→[甘遂大戟素,甘遂大戟素]→肾←[砒霜砷]←砒石"
+    ],
+    "herb_a": "大戟",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_肾_大戟_轻粉",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：大戟与轻粉均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免大戟与轻粉同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "大戟→[甘遂大戟素,甘遂大戟素]→肾←[轻粉汞]←轻粉"
+    ],
+    "herb_a": "大戟",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_共损_肾_大戟_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：大戟与斑蝥均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免大戟与斑蝥同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "大戟→[甘遂大戟素,甘遂大戟素]→肾←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "大戟",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_肾_朱砂_雄黄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：朱砂与雄黄均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免朱砂与雄黄同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "朱砂→[朱砂汞]→肾←[雄黄砷]←雄黄"
+    ],
+    "herb_a": "朱砂",
+    "herb_b": "雄黄"
+  },
+  {
+    "name": "图推理_共损_肾_朱砂_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：朱砂与砒石均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免朱砂与砒石同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "朱砂→[朱砂汞]→肾←[砒霜砷]←砒石"
+    ],
+    "herb_a": "朱砂",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_肾_朱砂_轻粉",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：朱砂与轻粉均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免朱砂与轻粉同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "朱砂→[朱砂汞]→肾←[轻粉汞]←轻粉"
+    ],
+    "herb_a": "朱砂",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_共损_肾_朱砂_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：朱砂与斑蝥均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免朱砂与斑蝥同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "朱砂→[朱砂汞]→肾←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "朱砂",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_肾_雄黄_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：雄黄与砒石均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免雄黄与砒石同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "雄黄→[雄黄砷]→肾←[砒霜砷]←砒石"
+    ],
+    "herb_a": "雄黄",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_肾_雄黄_轻粉",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：雄黄与轻粉均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免雄黄与轻粉同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "雄黄→[雄黄砷]→肾←[轻粉汞]←轻粉"
+    ],
+    "herb_a": "雄黄",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_共损_肾_雄黄_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：雄黄与斑蝥均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免雄黄与斑蝥同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "雄黄→[雄黄砷]→肾←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "雄黄",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_肾_砒石_轻粉",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：砒石与轻粉均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免砒石与轻粉同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "砒石→[砒霜砷]→肾←[轻粉汞]←轻粉"
+    ],
+    "herb_a": "砒石",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_共损_肾_砒石_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：砒石与斑蝥均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免砒石与斑蝥同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "砒石→[砒霜砷]→肾←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "砒石",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_肾_轻粉_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：轻粉与斑蝥均损伤肾，合用可能导致肾毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免轻粉与斑蝥同用，两者均可损伤肾，合用增加肾毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "轻粉→[轻粉汞]→肾←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "轻粉",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_肝_苍耳子_巴豆",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：苍耳子与巴豆均损伤肝，合用可能导致肝毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免苍耳子与巴豆同用，两者均可损伤肝，合用增加肝毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "苍耳子→[苍耳子毒蛋白]→肝←[巴豆毒素]←巴豆"
+    ],
+    "herb_a": "苍耳子",
+    "herb_b": "巴豆"
+  },
+  {
+    "name": "图推理_共损_肝_苍耳子_雄黄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：苍耳子与雄黄均损伤肝，合用可能导致肝毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免苍耳子与雄黄同用，两者均可损伤肝，合用增加肝毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "苍耳子→[苍耳子毒蛋白]→肝←[雄黄砷]←雄黄"
+    ],
+    "herb_a": "苍耳子",
+    "herb_b": "雄黄"
+  },
+  {
+    "name": "图推理_共损_肝_苍耳子_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：苍耳子与砒石均损伤肝，合用可能导致肝毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免苍耳子与砒石同用，两者均可损伤肝，合用增加肝毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "苍耳子→[苍耳子毒蛋白]→肝←[砒霜砷]←砒石"
+    ],
+    "herb_a": "苍耳子",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_肝_苍耳子_轻粉",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：苍耳子与轻粉均损伤肝，合用可能导致肝毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免苍耳子与轻粉同用，两者均可损伤肝，合用增加肝毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "苍耳子→[苍耳子毒蛋白]→肝←[轻粉汞]←轻粉"
+    ],
+    "herb_a": "苍耳子",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_共损_肝_巴豆_雄黄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：巴豆与雄黄均损伤肝，合用可能导致肝毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免巴豆与雄黄同用，两者均可损伤肝，合用增加肝毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "巴豆→[巴豆毒素]→肝←[雄黄砷]←雄黄"
+    ],
+    "herb_a": "巴豆",
+    "herb_b": "雄黄"
+  },
+  {
+    "name": "图推理_共损_肝_巴豆_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：巴豆与砒石均损伤肝，合用可能导致肝毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免巴豆与砒石同用，两者均可损伤肝，合用增加肝毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "巴豆→[巴豆毒素]→肝←[砒霜砷]←砒石"
+    ],
+    "herb_a": "巴豆",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_肝_巴豆_轻粉",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：巴豆与轻粉均损伤肝，合用可能导致肝毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免巴豆与轻粉同用，两者均可损伤肝，合用增加肝毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "巴豆→[巴豆毒素]→肝←[轻粉汞]←轻粉"
+    ],
+    "herb_a": "巴豆",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_共损_肝_雄黄_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：雄黄与砒石均损伤肝，合用可能导致肝毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免雄黄与砒石同用，两者均可损伤肝，合用增加肝毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "雄黄→[雄黄砷]→肝←[砒霜砷]←砒石"
+    ],
+    "herb_a": "雄黄",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_肝_雄黄_轻粉",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：雄黄与轻粉均损伤肝，合用可能导致肝毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免雄黄与轻粉同用，两者均可损伤肝，合用增加肝毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "雄黄→[雄黄砷]→肝←[轻粉汞]←轻粉"
+    ],
+    "herb_a": "雄黄",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_共损_肝_砒石_轻粉",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：砒石与轻粉均损伤肝，合用可能导致肝毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免砒石与轻粉同用，两者均可损伤肝，合用增加肝毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "砒石→[砒霜砷]→肝←[轻粉汞]←轻粉"
+    ],
+    "herb_a": "砒石",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_共损_胃肠道_甘遂_大戟",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：甘遂与大戟均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免甘遂与大戟同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "甘遂→[甘遂大戟素,甘遂大戟素]→胃肠道←[甘遂大戟素,甘遂大戟素]←大戟"
+    ],
+    "herb_a": "甘遂",
+    "herb_b": "大戟"
+  },
+  {
+    "name": "图推理_共损_胃肠道_甘遂_芫花",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：甘遂与芫花均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免甘遂与芫花同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "甘遂→[甘遂大戟素,甘遂大戟素]→胃肠道←[芫花酯]←芫花"
+    ],
+    "herb_a": "甘遂",
+    "herb_b": "芫花"
+  },
+  {
+    "name": "图推理_共损_胃肠道_甘遂_巴豆",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：甘遂与巴豆均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免甘遂与巴豆同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "甘遂→[甘遂大戟素,甘遂大戟素]→胃肠道←[巴豆毒素]←巴豆"
+    ],
+    "herb_a": "甘遂",
+    "herb_b": "巴豆"
+  },
+  {
+    "name": "图推理_共损_胃肠道_甘遂_吴茱萸",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：甘遂与吴茱萸均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免甘遂与吴茱萸同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "甘遂→[甘遂大戟素,甘遂大戟素]→胃肠道←[吴茱萸碱]←吴茱萸"
+    ],
+    "herb_a": "甘遂",
+    "herb_b": "吴茱萸"
+  },
+  {
+    "name": "图推理_共损_胃肠道_甘遂_半夏",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：甘遂与半夏均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免甘遂与半夏同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "甘遂→[甘遂大戟素,甘遂大戟素]→胃肠道←[半夏草酸钙]←半夏"
+    ],
+    "herb_a": "甘遂",
+    "herb_b": "半夏"
+  },
+  {
+    "name": "图推理_共损_胃肠道_甘遂_天南星",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：甘遂与天南星均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免甘遂与天南星同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "甘遂→[甘遂大戟素,甘遂大戟素]→胃肠道←[天南星皂苷,天南星皂苷]←天南星"
+    ],
+    "herb_a": "甘遂",
+    "herb_b": "天南星"
+  },
+  {
+    "name": "图推理_共损_胃肠道_甘遂_白附子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：甘遂与白附子均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免甘遂与白附子同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "甘遂→[甘遂大戟素,甘遂大戟素]→胃肠道←[天南星皂苷,天南星皂苷]←白附子"
+    ],
+    "herb_a": "甘遂",
+    "herb_b": "白附子"
+  },
+  {
+    "name": "图推理_共损_胃肠道_甘遂_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：甘遂与斑蝥均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免甘遂与斑蝥同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "甘遂→[甘遂大戟素,甘遂大戟素]→胃肠道←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "甘遂",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_胃肠道_大戟_芫花",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：大戟与芫花均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免大戟与芫花同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "大戟→[甘遂大戟素,甘遂大戟素]→胃肠道←[芫花酯]←芫花"
+    ],
+    "herb_a": "大戟",
+    "herb_b": "芫花"
+  },
+  {
+    "name": "图推理_共损_胃肠道_大戟_巴豆",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：大戟与巴豆均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免大戟与巴豆同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "大戟→[甘遂大戟素,甘遂大戟素]→胃肠道←[巴豆毒素]←巴豆"
+    ],
+    "herb_a": "大戟",
+    "herb_b": "巴豆"
+  },
+  {
+    "name": "图推理_共损_胃肠道_大戟_吴茱萸",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：大戟与吴茱萸均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免大戟与吴茱萸同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "大戟→[甘遂大戟素,甘遂大戟素]→胃肠道←[吴茱萸碱]←吴茱萸"
+    ],
+    "herb_a": "大戟",
+    "herb_b": "吴茱萸"
+  },
+  {
+    "name": "图推理_共损_胃肠道_大戟_半夏",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：大戟与半夏均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免大戟与半夏同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "大戟→[甘遂大戟素,甘遂大戟素]→胃肠道←[半夏草酸钙]←半夏"
+    ],
+    "herb_a": "大戟",
+    "herb_b": "半夏"
+  },
+  {
+    "name": "图推理_共损_胃肠道_大戟_天南星",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：大戟与天南星均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免大戟与天南星同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "大戟→[甘遂大戟素,甘遂大戟素]→胃肠道←[天南星皂苷,天南星皂苷]←天南星"
+    ],
+    "herb_a": "大戟",
+    "herb_b": "天南星"
+  },
+  {
+    "name": "图推理_共损_胃肠道_大戟_白附子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：大戟与白附子均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免大戟与白附子同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "大戟→[甘遂大戟素,甘遂大戟素]→胃肠道←[天南星皂苷,天南星皂苷]←白附子"
+    ],
+    "herb_a": "大戟",
+    "herb_b": "白附子"
+  },
+  {
+    "name": "图推理_共损_胃肠道_大戟_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：大戟与斑蝥均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免大戟与斑蝥同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "大戟→[甘遂大戟素,甘遂大戟素]→胃肠道←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "大戟",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_胃肠道_芫花_巴豆",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：芫花与巴豆均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免芫花与巴豆同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "芫花→[芫花酯]→胃肠道←[巴豆毒素]←巴豆"
+    ],
+    "herb_a": "芫花",
+    "herb_b": "巴豆"
+  },
+  {
+    "name": "图推理_共损_胃肠道_芫花_吴茱萸",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：芫花与吴茱萸均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免芫花与吴茱萸同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "芫花→[芫花酯]→胃肠道←[吴茱萸碱]←吴茱萸"
+    ],
+    "herb_a": "芫花",
+    "herb_b": "吴茱萸"
+  },
+  {
+    "name": "图推理_共损_胃肠道_芫花_半夏",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：芫花与半夏均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免芫花与半夏同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "芫花→[芫花酯]→胃肠道←[半夏草酸钙]←半夏"
+    ],
+    "herb_a": "芫花",
+    "herb_b": "半夏"
+  },
+  {
+    "name": "图推理_共损_胃肠道_芫花_天南星",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：芫花与天南星均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免芫花与天南星同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "芫花→[芫花酯]→胃肠道←[天南星皂苷,天南星皂苷]←天南星"
+    ],
+    "herb_a": "芫花",
+    "herb_b": "天南星"
+  },
+  {
+    "name": "图推理_共损_胃肠道_芫花_白附子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：芫花与白附子均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免芫花与白附子同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "芫花→[芫花酯]→胃肠道←[天南星皂苷,天南星皂苷]←白附子"
+    ],
+    "herb_a": "芫花",
+    "herb_b": "白附子"
+  },
+  {
+    "name": "图推理_共损_胃肠道_芫花_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：芫花与斑蝥均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免芫花与斑蝥同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "芫花→[芫花酯]→胃肠道←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "芫花",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_胃肠道_巴豆_吴茱萸",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：巴豆与吴茱萸均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免巴豆与吴茱萸同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "巴豆→[巴豆毒素]→胃肠道←[吴茱萸碱]←吴茱萸"
+    ],
+    "herb_a": "巴豆",
+    "herb_b": "吴茱萸"
+  },
+  {
+    "name": "图推理_共损_胃肠道_巴豆_半夏",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：巴豆与半夏均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免巴豆与半夏同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "巴豆→[巴豆毒素]→胃肠道←[半夏草酸钙]←半夏"
+    ],
+    "herb_a": "巴豆",
+    "herb_b": "半夏"
+  },
+  {
+    "name": "图推理_共损_胃肠道_巴豆_天南星",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：巴豆与天南星均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免巴豆与天南星同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "巴豆→[巴豆毒素]→胃肠道←[天南星皂苷,天南星皂苷]←天南星"
+    ],
+    "herb_a": "巴豆",
+    "herb_b": "天南星"
+  },
+  {
+    "name": "图推理_共损_胃肠道_巴豆_白附子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：巴豆与白附子均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免巴豆与白附子同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "巴豆→[巴豆毒素]→胃肠道←[天南星皂苷,天南星皂苷]←白附子"
+    ],
+    "herb_a": "巴豆",
+    "herb_b": "白附子"
+  },
+  {
+    "name": "图推理_共损_胃肠道_巴豆_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：巴豆与斑蝥均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免巴豆与斑蝥同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "巴豆→[巴豆毒素]→胃肠道←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "巴豆",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_胃肠道_吴茱萸_半夏",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：吴茱萸与半夏均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免吴茱萸与半夏同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "吴茱萸→[吴茱萸碱]→胃肠道←[半夏草酸钙]←半夏"
+    ],
+    "herb_a": "吴茱萸",
+    "herb_b": "半夏"
+  },
+  {
+    "name": "图推理_共损_胃肠道_吴茱萸_天南星",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：吴茱萸与天南星均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免吴茱萸与天南星同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "吴茱萸→[吴茱萸碱]→胃肠道←[天南星皂苷,天南星皂苷]←天南星"
+    ],
+    "herb_a": "吴茱萸",
+    "herb_b": "天南星"
+  },
+  {
+    "name": "图推理_共损_胃肠道_吴茱萸_白附子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：吴茱萸与白附子均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免吴茱萸与白附子同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "吴茱萸→[吴茱萸碱]→胃肠道←[天南星皂苷,天南星皂苷]←白附子"
+    ],
+    "herb_a": "吴茱萸",
+    "herb_b": "白附子"
+  },
+  {
+    "name": "图推理_共损_胃肠道_吴茱萸_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：吴茱萸与斑蝥均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免吴茱萸与斑蝥同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "吴茱萸→[吴茱萸碱]→胃肠道←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "吴茱萸",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_胃肠道_半夏_天南星",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：半夏与天南星均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免半夏与天南星同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "半夏→[半夏草酸钙]→胃肠道←[天南星皂苷,天南星皂苷]←天南星"
+    ],
+    "herb_a": "半夏",
+    "herb_b": "天南星"
+  },
+  {
+    "name": "图推理_共损_胃肠道_半夏_白附子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：半夏与白附子均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免半夏与白附子同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "半夏→[半夏草酸钙]→胃肠道←[天南星皂苷,天南星皂苷]←白附子"
+    ],
+    "herb_a": "半夏",
+    "herb_b": "白附子"
+  },
+  {
+    "name": "图推理_共损_胃肠道_半夏_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：半夏与斑蝥均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免半夏与斑蝥同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "半夏→[半夏草酸钙]→胃肠道←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "半夏",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_胃肠道_天南星_白附子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：天南星与白附子均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免天南星与白附子同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "天南星→[天南星皂苷,天南星皂苷]→胃肠道←[天南星皂苷,天南星皂苷]←白附子"
+    ],
+    "herb_a": "天南星",
+    "herb_b": "白附子"
+  },
+  {
+    "name": "图推理_共损_胃肠道_天南星_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：天南星与斑蝥均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免天南星与斑蝥同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "天南星→[天南星皂苷,天南星皂苷]→胃肠道←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "天南星",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_胃肠道_白附子_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：白附子与斑蝥均损伤胃肠道，合用可能导致胃肠道毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免白附子与斑蝥同用，两者均可损伤胃肠道，合用增加胃肠道毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "白附子→[天南星皂苷,天南星皂苷]→胃肠道←[斑蝥素]←斑蝥"
+    ],
+    "herb_a": "白附子",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共损_胎盘_芫花_朱砂",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：芫花与朱砂均损伤胎盘，合用可能导致胎盘毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免芫花与朱砂同用，两者均可损伤胎盘，合用增加胎盘毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "芫花→[芫花酯,芫花酯]→胎盘←[朱砂汞,朱砂汞]←朱砂"
+    ],
+    "herb_a": "芫花",
+    "herb_b": "朱砂"
+  },
+  {
+    "name": "图推理_共损_胎盘_芫花_麝香",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：芫花与麝香均损伤胎盘，合用可能导致胎盘毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免芫花与麝香同用，两者均可损伤胎盘，合用增加胎盘毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "芫花→[芫花酯,芫花酯]→胎盘←[麝香酮,麝香酮]←麝香"
+    ],
+    "herb_a": "芫花",
+    "herb_b": "麝香"
+  },
+  {
+    "name": "图推理_共损_胎盘_芫花_冰片",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：芫花与冰片均损伤胎盘，合用可能导致胎盘毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免芫花与冰片同用，两者均可损伤胎盘，合用增加胎盘毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "芫花→[芫花酯,芫花酯]→胎盘←[冰片,冰片]←冰片"
+    ],
+    "herb_a": "芫花",
+    "herb_b": "冰片"
+  },
+  {
+    "name": "图推理_共损_胎盘_朱砂_麝香",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：朱砂与麝香均损伤胎盘，合用可能导致胎盘毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免朱砂与麝香同用，两者均可损伤胎盘，合用增加胎盘毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "朱砂→[朱砂汞,朱砂汞]→胎盘←[麝香酮,麝香酮]←麝香"
+    ],
+    "herb_a": "朱砂",
+    "herb_b": "麝香"
+  },
+  {
+    "name": "图推理_共损_胎盘_朱砂_冰片",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：朱砂与冰片均损伤胎盘，合用可能导致胎盘毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免朱砂与冰片同用，两者均可损伤胎盘，合用增加胎盘毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "朱砂→[朱砂汞,朱砂汞]→胎盘←[冰片,冰片]←冰片"
+    ],
+    "herb_a": "朱砂",
+    "herb_b": "冰片"
+  },
+  {
+    "name": "图推理_共损_胎盘_麝香_冰片",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：麝香与冰片均损伤胎盘，合用可能导致胎盘毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免麝香与冰片同用，两者均可损伤胎盘，合用增加胎盘毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "麝香→[麝香酮,麝香酮]→胎盘←[冰片,冰片]←冰片"
+    ],
+    "herb_a": "麝香",
+    "herb_b": "冰片"
+  },
+  {
+    "name": "图推理_共损_心_川乌_草乌",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：川乌与草乌均损伤心，合用可能导致心毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免川乌与草乌同用，两者均可损伤心，合用增加心毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "川乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→心←[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]←草乌"
+    ],
+    "herb_a": "川乌",
+    "herb_b": "草乌"
+  },
+  {
+    "name": "图推理_共损_心_川乌_附子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：川乌与附子均损伤心，合用可能导致心毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免川乌与附子同用，两者均可损伤心，合用增加心毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "川乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→心←[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]←附子"
+    ],
+    "herb_a": "川乌",
+    "herb_b": "附子"
+  },
+  {
+    "name": "图推理_共损_心_川乌_天雄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：川乌与天雄均损伤心，合用可能导致心毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免川乌与天雄同用，两者均可损伤心，合用增加心毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "川乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→心←[乌头碱,乌头碱,乌头碱,乌头碱]←天雄"
+    ],
+    "herb_a": "川乌",
+    "herb_b": "天雄"
+  },
+  {
+    "name": "图推理_共损_心_草乌_附子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：草乌与附子均损伤心，合用可能导致心毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免草乌与附子同用，两者均可损伤心，合用增加心毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "草乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→心←[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]←附子"
+    ],
+    "herb_a": "草乌",
+    "herb_b": "附子"
+  },
+  {
+    "name": "图推理_共损_心_草乌_天雄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：草乌与天雄均损伤心，合用可能导致心毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免草乌与天雄同用，两者均可损伤心，合用增加心毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "草乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→心←[乌头碱,乌头碱,乌头碱,乌头碱]←天雄"
+    ],
+    "herb_a": "草乌",
+    "herb_b": "天雄"
+  },
+  {
+    "name": "图推理_共损_心_附子_天雄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：附子与天雄均损伤心，合用可能导致心毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免附子与天雄同用，两者均可损伤心，合用增加心毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "附子→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→心←[乌头碱,乌头碱,乌头碱,乌头碱]←天雄"
+    ],
+    "herb_a": "附子",
+    "herb_b": "天雄"
+  },
+  {
+    "name": "图推理_共损_神经系统_川乌_草乌",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：川乌与草乌均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免川乌与草乌同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "川乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]←草乌"
+    ],
+    "herb_a": "川乌",
+    "herb_b": "草乌"
+  },
+  {
+    "name": "图推理_共损_神经系统_川乌_附子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：川乌与附子均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免川乌与附子同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "川乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]←附子"
+    ],
+    "herb_a": "川乌",
+    "herb_b": "附子"
+  },
+  {
+    "name": "图推理_共损_神经系统_川乌_朱砂",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：川乌与朱砂均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免川乌与朱砂同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "川乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[朱砂汞]←朱砂"
+    ],
+    "herb_a": "川乌",
+    "herb_b": "朱砂"
+  },
+  {
+    "name": "图推理_共损_神经系统_川乌_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：川乌与砒石均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免川乌与砒石同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "川乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[砒霜砷]←砒石"
+    ],
+    "herb_a": "川乌",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_神经系统_川乌_马钱子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：川乌与马钱子均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免川乌与马钱子同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "川乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[马钱子碱]←马钱子"
+    ],
+    "herb_a": "川乌",
+    "herb_b": "马钱子"
+  },
+  {
+    "name": "图推理_共损_神经系统_川乌_天雄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：川乌与天雄均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免川乌与天雄同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "川乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[乌头碱,乌头碱,乌头碱,乌头碱]←天雄"
+    ],
+    "herb_a": "川乌",
+    "herb_b": "天雄"
+  },
+  {
+    "name": "图推理_共损_神经系统_草乌_附子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：草乌与附子均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免草乌与附子同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "草乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]←附子"
+    ],
+    "herb_a": "草乌",
+    "herb_b": "附子"
+  },
+  {
+    "name": "图推理_共损_神经系统_草乌_朱砂",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：草乌与朱砂均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免草乌与朱砂同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "草乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[朱砂汞]←朱砂"
+    ],
+    "herb_a": "草乌",
+    "herb_b": "朱砂"
+  },
+  {
+    "name": "图推理_共损_神经系统_草乌_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：草乌与砒石均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免草乌与砒石同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "草乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[砒霜砷]←砒石"
+    ],
+    "herb_a": "草乌",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_神经系统_草乌_马钱子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：草乌与马钱子均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免草乌与马钱子同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "草乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[马钱子碱]←马钱子"
+    ],
+    "herb_a": "草乌",
+    "herb_b": "马钱子"
+  },
+  {
+    "name": "图推理_共损_神经系统_草乌_天雄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：草乌与天雄均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免草乌与天雄同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "草乌→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[乌头碱,乌头碱,乌头碱,乌头碱]←天雄"
+    ],
+    "herb_a": "草乌",
+    "herb_b": "天雄"
+  },
+  {
+    "name": "图推理_共损_神经系统_附子_朱砂",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：附子与朱砂均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免附子与朱砂同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "附子→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[朱砂汞]←朱砂"
+    ],
+    "herb_a": "附子",
+    "herb_b": "朱砂"
+  },
+  {
+    "name": "图推理_共损_神经系统_附子_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：附子与砒石均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免附子与砒石同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "附子→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[砒霜砷]←砒石"
+    ],
+    "herb_a": "附子",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_神经系统_附子_马钱子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：附子与马钱子均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免附子与马钱子同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "附子→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[马钱子碱]←马钱子"
+    ],
+    "herb_a": "附子",
+    "herb_b": "马钱子"
+  },
+  {
+    "name": "图推理_共损_神经系统_附子_天雄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：附子与天雄均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免附子与天雄同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "附子→[乌头碱,乌头碱,乌头碱,乌头碱,次乌头碱,次乌头碱,次乌头碱]→神经系统←[乌头碱,乌头碱,乌头碱,乌头碱]←天雄"
+    ],
+    "herb_a": "附子",
+    "herb_b": "天雄"
+  },
+  {
+    "name": "图推理_共损_神经系统_朱砂_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：朱砂与砒石均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免朱砂与砒石同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "朱砂→[朱砂汞]→神经系统←[砒霜砷]←砒石"
+    ],
+    "herb_a": "朱砂",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_神经系统_朱砂_马钱子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：朱砂与马钱子均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免朱砂与马钱子同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "朱砂→[朱砂汞]→神经系统←[马钱子碱]←马钱子"
+    ],
+    "herb_a": "朱砂",
+    "herb_b": "马钱子"
+  },
+  {
+    "name": "图推理_共损_神经系统_朱砂_天雄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：朱砂与天雄均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免朱砂与天雄同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "朱砂→[朱砂汞]→神经系统←[乌头碱,乌头碱,乌头碱,乌头碱]←天雄"
+    ],
+    "herb_a": "朱砂",
+    "herb_b": "天雄"
+  },
+  {
+    "name": "图推理_共损_神经系统_砒石_马钱子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：砒石与马钱子均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免砒石与马钱子同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "砒石→[砒霜砷]→神经系统←[马钱子碱]←马钱子"
+    ],
+    "herb_a": "砒石",
+    "herb_b": "马钱子"
+  },
+  {
+    "name": "图推理_共损_神经系统_砒石_天雄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：砒石与天雄均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免砒石与天雄同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "砒石→[砒霜砷]→神经系统←[乌头碱,乌头碱,乌头碱,乌头碱]←天雄"
+    ],
+    "herb_a": "砒石",
+    "herb_b": "天雄"
+  },
+  {
+    "name": "图推理_共损_神经系统_马钱子_天雄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "high",
+    "source": "知识图谱推理：马钱子与天雄均损伤神经系统，合用可能导致神经系统毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免马钱子与天雄同用，两者均可损伤神经系统，合用增加神经系统毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "马钱子→[马钱子碱]→神经系统←[乌头碱,乌头碱,乌头碱,乌头碱]←天雄"
+    ],
+    "herb_a": "马钱子",
+    "herb_b": "天雄"
+  },
+  {
+    "name": "图推理_共损_血液_天南星_白附子",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：天南星与白附子均损伤血液，合用可能导致血液毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免天南星与白附子同用，两者均可损伤血液，合用增加血液毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "天南星→[天南星皂苷,天南星皂苷]→血液←[天南星皂苷,天南星皂苷]←白附子"
+    ],
+    "herb_a": "天南星",
+    "herb_b": "白附子"
+  },
+  {
+    "name": "图推理_共损_血液_天南星_雄黄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：天南星与雄黄均损伤血液，合用可能导致血液毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免天南星与雄黄同用，两者均可损伤血液，合用增加血液毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "天南星→[天南星皂苷,天南星皂苷]→血液←[雄黄砷]←雄黄"
+    ],
+    "herb_a": "天南星",
+    "herb_b": "雄黄"
+  },
+  {
+    "name": "图推理_共损_血液_天南星_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：天南星与砒石均损伤血液，合用可能导致血液毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免天南星与砒石同用，两者均可损伤血液，合用增加血液毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "天南星→[天南星皂苷,天南星皂苷]→血液←[砒霜砷]←砒石"
+    ],
+    "herb_a": "天南星",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_血液_白附子_雄黄",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：白附子与雄黄均损伤血液，合用可能导致血液毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免白附子与雄黄同用，两者均可损伤血液，合用增加血液毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "白附子→[天南星皂苷,天南星皂苷]→血液←[雄黄砷]←雄黄"
+    ],
+    "herb_a": "白附子",
+    "herb_b": "雄黄"
+  },
+  {
+    "name": "图推理_共损_血液_白附子_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：白附子与砒石均损伤血液，合用可能导致血液毒性累积",
+    "confidence": 0.7,
+    "suggestion": "建议避免白附子与砒石同用，两者均可损伤血液，合用增加血液毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "白附子→[天南星皂苷,天南星皂苷]→血液←[砒霜砷]←砒石"
+    ],
+    "herb_a": "白附子",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_共损_血液_雄黄_砒石",
+    "type": "forbidden_combination",
+    "priority": 70,
+    "severity": "medium",
+    "source": "知识图谱推理：雄黄与砒石均损伤血液，合用可能导致血液毒性累积",
+    "confidence": 0.85,
+    "suggestion": "建议避免雄黄与砒石同用，两者均可损伤血液，合用增加血液毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "雄黄→[雄黄砷]→血液←[砒霜砷]←砒石"
+    ],
+    "herb_a": "雄黄",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_妊娠_胎盘穿透_朱砂",
+    "type": "pregnancy_forbidden",
+    "priority": 88,
+    "severity": "high",
+    "source": "知识图谱推理：朱砂含朱砂汞，可穿透胎盘屏障",
+    "confidence": 0.8,
+    "suggestion": "妊娠期慎用朱砂，其含有的朱砂汞可穿透胎盘，存在胎儿毒性风险",
+    "inferred": true,
+    "reasoning_path": [
+      "朱砂→[朱砂汞]→胎盘屏障"
+    ],
+    "herb_a": "朱砂"
+  },
+  {
+    "name": "图推理_归经毒性_心_附子_朱砂",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：附子与朱砂同归心经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "附子与朱砂均为毒性药材且同归心经，合用时需注意对心脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "附子→[归心经,有毒]←朱砂"
+    ],
+    "herb_a": "附子",
+    "herb_b": "朱砂"
+  },
+  {
+    "name": "图推理_归经毒性_肾_附子_轻粉",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：附子与轻粉同归肾经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "附子与轻粉均为毒性药材且同归肾经，合用时需注意对肾脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "附子→[归肾经,有毒]←轻粉"
+    ],
+    "herb_a": "附子",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_归经毒性_肾_附子_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：附子与斑蝥同归肾经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "附子与斑蝥均为毒性药材且同归肾经，合用时需注意对肾脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "附子→[归肾经,有毒]←斑蝥"
+    ],
+    "herb_a": "附子",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_归经毒性_肾_轻粉_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：轻粉与斑蝥同归肾经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "轻粉与斑蝥均为毒性药材且同归肾经，合用时需注意对肾脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "轻粉→[归肾经,有毒]←斑蝥"
+    ],
+    "herb_a": "轻粉",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_归经毒性_肝_藜芦_雄黄",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：藜芦与雄黄同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "藜芦与雄黄均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "藜芦→[归肝经,有毒]←雄黄"
+    ],
+    "herb_a": "藜芦",
+    "herb_b": "雄黄"
+  },
+  {
+    "name": "图推理_归经毒性_肝_藜芦_砒石",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：藜芦与砒石同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "藜芦与砒石均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "藜芦→[归肝经,有毒]←砒石"
+    ],
+    "herb_a": "藜芦",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_归经毒性_肝_藜芦_轻粉",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：藜芦与轻粉同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "藜芦与轻粉均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "藜芦→[归肝经,有毒]←轻粉"
+    ],
+    "herb_a": "藜芦",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_归经毒性_肝_藜芦_马钱子",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：藜芦与马钱子同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "藜芦与马钱子均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "藜芦→[归肝经,有毒]←马钱子"
+    ],
+    "herb_a": "藜芦",
+    "herb_b": "马钱子"
+  },
+  {
+    "name": "图推理_归经毒性_肝_藜芦_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：藜芦与斑蝥同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "藜芦与斑蝥均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "藜芦→[归肝经,有毒]←斑蝥"
+    ],
+    "herb_a": "藜芦",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_归经毒性_肝_雄黄_砒石",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：雄黄与砒石同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "雄黄与砒石均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "雄黄→[归肝经,有毒]←砒石"
+    ],
+    "herb_a": "雄黄",
+    "herb_b": "砒石"
+  },
+  {
+    "name": "图推理_归经毒性_肝_雄黄_轻粉",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：雄黄与轻粉同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "雄黄与轻粉均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "雄黄→[归肝经,有毒]←轻粉"
+    ],
+    "herb_a": "雄黄",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_归经毒性_肝_雄黄_马钱子",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：雄黄与马钱子同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "雄黄与马钱子均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "雄黄→[归肝经,有毒]←马钱子"
+    ],
+    "herb_a": "雄黄",
+    "herb_b": "马钱子"
+  },
+  {
+    "name": "图推理_归经毒性_肝_雄黄_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：雄黄与斑蝥同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "雄黄与斑蝥均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "雄黄→[归肝经,有毒]←斑蝥"
+    ],
+    "herb_a": "雄黄",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_归经毒性_肝_砒石_轻粉",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：砒石与轻粉同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "砒石与轻粉均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "砒石→[归肝经,有毒]←轻粉"
+    ],
+    "herb_a": "砒石",
+    "herb_b": "轻粉"
+  },
+  {
+    "name": "图推理_归经毒性_肝_砒石_马钱子",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：砒石与马钱子同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "砒石与马钱子均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "砒石→[归肝经,有毒]←马钱子"
+    ],
+    "herb_a": "砒石",
+    "herb_b": "马钱子"
+  },
+  {
+    "name": "图推理_归经毒性_肝_砒石_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：砒石与斑蝥同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "砒石与斑蝥均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "砒石→[归肝经,有毒]←斑蝥"
+    ],
+    "herb_a": "砒石",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_归经毒性_肝_轻粉_马钱子",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：轻粉与马钱子同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "轻粉与马钱子均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "轻粉→[归肝经,有毒]←马钱子"
+    ],
+    "herb_a": "轻粉",
+    "herb_b": "马钱子"
+  },
+  {
+    "name": "图推理_归经毒性_肝_轻粉_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：轻粉与斑蝥同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "轻粉与斑蝥均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "轻粉→[归肝经,有毒]←斑蝥"
+    ],
+    "herb_a": "轻粉",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_归经毒性_肝_马钱子_斑蝥",
+    "type": "forbidden_combination",
+    "priority": 60,
+    "severity": "medium",
+    "source": "知识图谱推理：马钱子与斑蝥同归肝经且均为毒性药材",
+    "confidence": 0.65,
+    "suggestion": "马钱子与斑蝥均为毒性药材且同归肝经，合用时需注意对肝脏的累积毒性",
+    "inferred": true,
+    "reasoning_path": [
+      "马钱子→[归肝经,有毒]←斑蝥"
+    ],
+    "herb_a": "马钱子",
+    "herb_b": "斑蝥"
+  },
+  {
+    "name": "图推理_共禁_天花粉_白及",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：天花粉与白及共享2个配伍禁忌（附子、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "天花粉与白及共同与附子、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "天花粉←→[禁忌:附子、乌头]←→白及"
+    ],
+    "herb_a": "天花粉",
+    "herb_b": "白及"
+  },
+  {
+    "name": "图推理_共禁_天花粉_半夏",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：天花粉与半夏共享2个配伍禁忌（附子、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "天花粉与半夏共同与附子、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "天花粉←→[禁忌:附子、乌头]←→半夏"
+    ],
+    "herb_a": "天花粉",
+    "herb_b": "半夏"
+  },
+  {
+    "name": "图推理_共禁_天花粉_瓜蒌",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：天花粉与瓜蒌共享2个配伍禁忌（附子、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "天花粉与瓜蒌共同与附子、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "天花粉←→[禁忌:附子、乌头]←→瓜蒌"
+    ],
+    "herb_a": "天花粉",
+    "herb_b": "瓜蒌"
+  },
+  {
+    "name": "图推理_共禁_天花粉_白蔹",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：天花粉与白蔹共享2个配伍禁忌（附子、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "天花粉与白蔹共同与附子、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "天花粉←→[禁忌:附子、乌头]←→白蔹"
+    ],
+    "herb_a": "天花粉",
+    "herb_b": "白蔹"
+  },
+  {
+    "name": "图推理_共禁_天花粉_贝母",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：天花粉与贝母共享2个配伍禁忌（附子、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "天花粉与贝母共同与附子、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "天花粉←→[禁忌:附子、乌头]←→贝母"
+    ],
+    "herb_a": "天花粉",
+    "herb_b": "贝母"
+  },
+  {
+    "name": "图推理_共禁_川乌_草乌",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：川乌与草乌共享5个配伍禁忌（川贝母、贝母、瓜蒌等）",
+    "confidence": 0.6,
+    "suggestion": "川乌与草乌共同与川贝母、贝母、瓜蒌等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "川乌←→[禁忌:川贝母、贝母、瓜蒌]←→草乌"
+    ],
+    "herb_a": "川乌",
+    "herb_b": "草乌"
+  },
+  {
+    "name": "图推理_共禁_川乌_附子",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：川乌与附子共享5个配伍禁忌（川贝母、贝母、瓜蒌等）",
+    "confidence": 0.6,
+    "suggestion": "川乌与附子共同与川贝母、贝母、瓜蒌等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "川乌←→[禁忌:川贝母、贝母、瓜蒌]←→附子"
+    ],
+    "herb_a": "川乌",
+    "herb_b": "附子"
+  },
+  {
+    "name": "图推理_共禁_川乌_乌头",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：川乌与乌头共享3个配伍禁忌（瓜蒌、贝母、半夏等）",
+    "confidence": 0.6,
+    "suggestion": "川乌与乌头共同与瓜蒌、贝母、半夏等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "川乌←→[禁忌:瓜蒌、贝母、半夏]←→乌头"
+    ],
+    "herb_a": "川乌",
+    "herb_b": "乌头"
+  },
+  {
+    "name": "图推理_共禁_草乌_附子",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：草乌与附子共享5个配伍禁忌（川贝母、贝母、瓜蒌等）",
+    "confidence": 0.6,
+    "suggestion": "草乌与附子共同与川贝母、贝母、瓜蒌等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "草乌←→[禁忌:川贝母、贝母、瓜蒌]←→附子"
+    ],
+    "herb_a": "草乌",
+    "herb_b": "附子"
+  },
+  {
+    "name": "图推理_共禁_草乌_乌头",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：草乌与乌头共享3个配伍禁忌（瓜蒌、贝母、半夏等）",
+    "confidence": 0.6,
+    "suggestion": "草乌与乌头共同与瓜蒌、贝母、半夏等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "草乌←→[禁忌:瓜蒌、贝母、半夏]←→乌头"
+    ],
+    "herb_a": "草乌",
+    "herb_b": "乌头"
+  },
+  {
+    "name": "图推理_共禁_附子_乌头",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：附子与乌头共享6个配伍禁忌（天花粉、贝母、白蔹等）",
+    "confidence": 0.6,
+    "suggestion": "附子与乌头共同与天花粉、贝母、白蔹等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "附子←→[禁忌:天花粉、贝母、白蔹]←→乌头"
+    ],
+    "herb_a": "附子",
+    "herb_b": "乌头"
+  },
+  {
+    "name": "图推理_共禁_白及_半夏",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：白及与半夏共享2个配伍禁忌（附子、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "白及与半夏共同与附子、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "白及←→[禁忌:附子、乌头]←→半夏"
+    ],
+    "herb_a": "白及",
+    "herb_b": "半夏"
+  },
+  {
+    "name": "图推理_共禁_白及_瓜蒌",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：白及与瓜蒌共享2个配伍禁忌（附子、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "白及与瓜蒌共同与附子、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "白及←→[禁忌:附子、乌头]←→瓜蒌"
+    ],
+    "herb_a": "白及",
+    "herb_b": "瓜蒌"
+  },
+  {
+    "name": "图推理_共禁_白及_白蔹",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：白及与白蔹共享2个配伍禁忌（附子、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "白及与白蔹共同与附子、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "白及←→[禁忌:附子、乌头]←→白蔹"
+    ],
+    "herb_a": "白及",
+    "herb_b": "白蔹"
+  },
+  {
+    "name": "图推理_共禁_白及_贝母",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：白及与贝母共享2个配伍禁忌（附子、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "白及与贝母共同与附子、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "白及←→[禁忌:附子、乌头]←→贝母"
+    ],
+    "herb_a": "白及",
+    "herb_b": "贝母"
+  },
+  {
+    "name": "图推理_共禁_半夏_川贝母",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：半夏与川贝母共享3个配伍禁忌（附子、草乌、川乌等）",
+    "confidence": 0.6,
+    "suggestion": "半夏与川贝母共同与附子、草乌、川乌等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "半夏←→[禁忌:附子、草乌、川乌]←→川贝母"
+    ],
+    "herb_a": "半夏",
+    "herb_b": "川贝母"
+  },
+  {
+    "name": "图推理_共禁_半夏_浙贝母",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：半夏与浙贝母共享3个配伍禁忌（附子、草乌、川乌等）",
+    "confidence": 0.6,
+    "suggestion": "半夏与浙贝母共同与附子、草乌、川乌等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "半夏←→[禁忌:附子、草乌、川乌]←→浙贝母"
+    ],
+    "herb_a": "半夏",
+    "herb_b": "浙贝母"
+  },
+  {
+    "name": "图推理_共禁_半夏_瓜蒌",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：半夏与瓜蒌共享4个配伍禁忌（附子、草乌、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "半夏与瓜蒌共同与附子、草乌、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "半夏←→[禁忌:附子、草乌、乌头]←→瓜蒌"
+    ],
+    "herb_a": "半夏",
+    "herb_b": "瓜蒌"
+  },
+  {
+    "name": "图推理_共禁_半夏_白蔹",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：半夏与白蔹共享2个配伍禁忌（附子、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "半夏与白蔹共同与附子、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "半夏←→[禁忌:附子、乌头]←→白蔹"
+    ],
+    "herb_a": "半夏",
+    "herb_b": "白蔹"
+  },
+  {
+    "name": "图推理_共禁_半夏_贝母",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：半夏与贝母共享4个配伍禁忌（附子、草乌、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "半夏与贝母共同与附子、草乌、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "半夏←→[禁忌:附子、草乌、乌头]←→贝母"
+    ],
+    "herb_a": "半夏",
+    "herb_b": "贝母"
+  },
+  {
+    "name": "图推理_共禁_川贝母_浙贝母",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：川贝母与浙贝母共享3个配伍禁忌（附子、草乌、川乌等）",
+    "confidence": 0.6,
+    "suggestion": "川贝母与浙贝母共同与附子、草乌、川乌等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "川贝母←→[禁忌:附子、草乌、川乌]←→浙贝母"
+    ],
+    "herb_a": "川贝母",
+    "herb_b": "浙贝母"
+  },
+  {
+    "name": "图推理_共禁_川贝母_瓜蒌",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：川贝母与瓜蒌共享3个配伍禁忌（附子、草乌、川乌等）",
+    "confidence": 0.6,
+    "suggestion": "川贝母与瓜蒌共同与附子、草乌、川乌等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "川贝母←→[禁忌:附子、草乌、川乌]←→瓜蒌"
+    ],
+    "herb_a": "川贝母",
+    "herb_b": "瓜蒌"
+  },
+  {
+    "name": "图推理_共禁_川贝母_贝母",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：川贝母与贝母共享3个配伍禁忌（附子、草乌、川乌等）",
+    "confidence": 0.6,
+    "suggestion": "川贝母与贝母共同与附子、草乌、川乌等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "川贝母←→[禁忌:附子、草乌、川乌]←→贝母"
+    ],
+    "herb_a": "川贝母",
+    "herb_b": "贝母"
+  },
+  {
+    "name": "图推理_共禁_浙贝母_瓜蒌",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：浙贝母与瓜蒌共享3个配伍禁忌（附子、草乌、川乌等）",
+    "confidence": 0.6,
+    "suggestion": "浙贝母与瓜蒌共同与附子、草乌、川乌等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "浙贝母←→[禁忌:附子、草乌、川乌]←→瓜蒌"
+    ],
+    "herb_a": "浙贝母",
+    "herb_b": "瓜蒌"
+  },
+  {
+    "name": "图推理_共禁_浙贝母_贝母",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：浙贝母与贝母共享3个配伍禁忌（附子、草乌、川乌等）",
+    "confidence": 0.6,
+    "suggestion": "浙贝母与贝母共同与附子、草乌、川乌等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "浙贝母←→[禁忌:附子、草乌、川乌]←→贝母"
+    ],
+    "herb_a": "浙贝母",
+    "herb_b": "贝母"
+  },
+  {
+    "name": "图推理_共禁_瓜蒌_白蔹",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：瓜蒌与白蔹共享2个配伍禁忌（附子、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "瓜蒌与白蔹共同与附子、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "瓜蒌←→[禁忌:附子、乌头]←→白蔹"
+    ],
+    "herb_a": "瓜蒌",
+    "herb_b": "白蔹"
+  },
+  {
+    "name": "图推理_共禁_瓜蒌_贝母",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：瓜蒌与贝母共享4个配伍禁忌（附子、草乌、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "瓜蒌与贝母共同与附子、草乌、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "瓜蒌←→[禁忌:附子、草乌、乌头]←→贝母"
+    ],
+    "herb_a": "瓜蒌",
+    "herb_b": "贝母"
+  },
+  {
+    "name": "图推理_共禁_白蔹_贝母",
+    "type": "forbidden_combination",
+    "priority": 55,
+    "severity": "medium",
+    "source": "知识图谱推理：白蔹与贝母共享2个配伍禁忌（附子、乌头等）",
+    "confidence": 0.6,
+    "suggestion": "白蔹与贝母共同与附子、乌头等药材相克，同方中若有这些药材须特别注意",
+    "inferred": true,
+    "reasoning_path": [
+      "白蔹←→[禁忌:附子、乌头]←→贝母"
+    ],
+    "herb_a": "白蔹",
+    "herb_b": "贝母"
+  }
+]

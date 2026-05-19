@@ -1,0 +1,86 @@
+/* ── Tag ── */
+.tag { display:inline-flex; align-items:center; gap:4px; padding:2px 8px; border-radius:20px; font-size:11px; font-weight:500; white-space:nowrap; border:1px solid transparent; }
+.tag_critical { background:var(--cinnabar-bg); color:var(--cinnabar); border-color:var(--cinnabar-bd); }
+.tag_high     { background:var(--amber-bg);    color:var(--amber);    border-color:var(--amber-bd); }
+.tag_medium   { background:var(--sapphire-bg); color:var(--sapphire); border-color:var(--sapphire-bd); }
+.tag_ok       { background:var(--pine-bg);     color:var(--pine);     border-color:var(--pine-bd); }
+.tag_default  { background:var(--paper-warm);  color:var(--ink-light);border-color:var(--paper-deep); }
+.tag_cross    { background:rgba(244,63,94,.08); color:#f43f5e; border-color:#fbb6c0; }
+.tag_graph    { background:rgba(147,51,234,.08); color:#9333ea; border-color:#d8b4fe; }
+
+/* ── Button ── */
+.btn { display:inline-flex; align-items:center; justify-content:center; gap:6px; border:none; border-radius:var(--radius); font-size:13px; font-family:var(--font-sans); cursor:pointer; transition:var(--trans); white-space:nowrap; }
+.btn:disabled { opacity:.45; cursor:not-allowed; }
+.btn_primary { background:var(--sidebar); color:#e8f0e0; box-shadow:0 1px 3px rgba(0,0,0,.2); }
+.btn_primary:hover:not(:disabled) { background:var(--sidebar-lit); box-shadow:var(--shadow-md); }
+.btn_ghost   { background:transparent; color:var(--ink-light); border:1px solid var(--card-border); }
+.btn_ghost:hover:not(:disabled) { background:var(--paper-warm); border-color:var(--ink-faint); color:var(--ink); }
+.btn_danger  { background:var(--cinnabar-bg); color:var(--cinnabar); border:1px solid var(--cinnabar-bd); }
+.btn_danger:hover:not(:disabled) { background:#fce8e7; }
+.btn_md { padding:7px 16px; }
+.btn_sm { padding:4px 10px; font-size:12px; }
+.btn_lg { padding:11px 24px; font-size:14px; }
+.btn_icon { padding:6px; width:30px; height:30px; }
+
+/* ── Card ── */
+.card { background:var(--card); border:1px solid var(--card-border); border-radius:var(--radius-lg); box-shadow:var(--shadow-sm); }
+.cardHeader { padding:13px 20px; border-bottom:1px solid var(--divider); display:flex; align-items:center; gap:9px; }
+.cardIcon { font-size:15px; flex-shrink:0; }
+.cardTitle { font-family:var(--font-serif); font-size:14px; font-weight:600; color:var(--ink); flex:1; }
+.cardExtra { margin-left:auto; display:flex; align-items:center; gap:8px; }
+.cardBody { padding:18px 20px; }
+.cardBodyNoPad { padding:0; }
+
+/* ── Form ── */
+.formField { display:flex; flex-direction:column; gap:5px; }
+.formLabel { font-size:12px; color:var(--ink-light); font-weight:500; }
+.formHint  { font-size:11px; color:var(--ink-faint); }
+.input, .select {
+  height:34px; background:var(--card); border:1px solid var(--card-border);
+  border-radius:var(--radius); padding:0 10px;
+  font-size:13px; font-family:var(--font-sans); color:var(--ink);
+  outline:none; transition:var(--trans); width:100%;
+}
+.input:focus, .select:focus { border-color:var(--pine); box-shadow:0 0 0 2px rgba(45,122,79,.12); }
+.select { appearance:none; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%237a6552'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 10px center; padding-right:28px; }
+
+/* ── Divider ── */
+.divider { border:none; border-top:1px solid var(--divider); margin:14px 0; }
+
+/* ── Empty ── */
+.empty { display:flex; flex-direction:column; align-items:center; justify-content:center; padding:48px 24px; gap:10px; color:var(--ink-faint); text-align:center; }
+.emptyIcon { font-size:40px; opacity:.4; }
+.emptyTitle { font-family:var(--font-serif); font-size:14px; }
+.emptyDesc { font-size:12px; }
+
+/* ── Spinner ── */
+.spinner { width:12px; height:12px; border:2px solid rgba(255,255,255,.3); border-top-color:currentColor; border-radius:50%; animation:spin .7s linear infinite; flex-shrink:0; }
+.spinnerIcon { display:inline-block; border:2px solid var(--paper-deep); border-top-color:var(--pine); border-radius:50%; animation:spin .7s linear infinite; }
+@keyframes spin { to { transform:rotate(360deg); } }
+
+/* ── Modal ── */
+.modalBackdrop { position:fixed; inset:0; background:rgba(42,31,20,.5); backdrop-filter:blur(4px); z-index:200; display:flex; align-items:center; justify-content:center; animation:fadeIn .15s ease; }
+.modal { background:var(--card); border-radius:var(--radius-lg); max-height:82vh; overflow:hidden; display:flex; flex-direction:column; box-shadow:var(--shadow-lg); animation:slideDown .2s ease; }
+.modalHeader { padding:15px 20px; border-bottom:1px solid var(--divider); display:flex; align-items:center; gap:10px; }
+.modalTitle { font-family:var(--font-serif); font-size:15px; font-weight:600; flex:1; }
+.modalClose { width:26px; height:26px; border-radius:4px; background:transparent; border:none; cursor:pointer; color:var(--ink-faint); font-size:16px; display:flex; align-items:center; justify-content:center; transition:var(--trans); }
+.modalClose:hover { background:var(--paper); color:var(--ink); }
+.modalBody { padding:20px; overflow-y:auto; flex:1; }
+
+/* ── Toast ── */
+.toastContainer { position:fixed; bottom:20px; right:20px; z-index:300; display:flex; flex-direction:column; gap:8px; }
+.toast { background:var(--ink); color:#e8f0e0; padding:10px 16px; border-radius:var(--radius); font-size:13px; max-width:320px; box-shadow:var(--shadow-lg); display:flex; align-items:center; gap:8px; animation:slideUp .25s ease; border-left:3px solid transparent; }
+.toast_success { border-color:var(--pine); }
+.toast_error   { border-color:var(--cinnabar); }
+.toast_info    { border-color:var(--sapphire); }
+
+/* ── Status dot ── */
+.statusDot { width:8px; height:8px; border-radius:50%; display:inline-block; flex-shrink:0; }
+.dot_ok       { background:var(--pine); }
+.dot_warning  { background:var(--amber); }
+.dot_critical { background:var(--cinnabar); }
+.dot_pending  { background:var(--ink-faint); animation:pulse 1.5s ease infinite; }
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.4} }
+@keyframes fadeIn  { from{opacity:0} to{opacity:1} }
+@keyframes slideDown { from{opacity:0;transform:translateY(-8px)} to{opacity:1;transform:none} }
+@keyframes slideUp   { from{opacity:0;transform:translateY(8px)}  to{opacity:1;transform:none} }

@@ -1,0 +1,2584 @@
+[
+  {
+    "name": "麻黄",
+    "max_dosage": 10,
+    "min_dosage": 2,
+    "category": "解表药·辛温解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "桂枝",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "解表药·辛温解表",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "紫苏叶",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "解表药·辛温解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "生姜",
+    "max_dosage": 15,
+    "min_dosage": 3,
+    "category": "解表药·辛温解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "荆芥",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "解表药·辛温解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "防风",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "解表药·辛温解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "羌活",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "解表药·辛温解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "白芷",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "解表药·辛温解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "细辛",
+    "max_dosage": 3,
+    "min_dosage": 1,
+    "category": "解表药·辛温解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "藁本",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "解表药·辛温解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "苍耳子",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "解表药·辛温解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "薄荷",
+    "max_dosage": 6,
+    "min_dosage": 3,
+    "category": "解表药·辛凉解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "牛蒡子",
+    "max_dosage": 10,
+    "min_dosage": 6,
+    "category": "解表药·辛凉解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "蝉蜕",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "解表药·辛凉解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "桑叶",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "解表药·辛凉解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "菊花",
+    "max_dosage": 15,
+    "min_dosage": 5,
+    "category": "解表药·辛凉解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "葛根",
+    "max_dosage": 15,
+    "min_dosage": 10,
+    "category": "解表药·辛凉解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "柴胡",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "解表药·辛凉解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "升麻",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "解表药·辛凉解表",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "石膏",
+    "max_dosage": 60,
+    "min_dosage": 15,
+    "category": "清热药·清热泻火",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "知母",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "清热药·清热泻火",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "天花粉",
+    "max_dosage": 15,
+    "min_dosage": 10,
+    "category": "清热药·清热泻火",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [
+      "附片"
+    ],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "黄芩",
+    "max_dosage": 15,
+    "min_dosage": 3,
+    "category": "清热药·清热燥湿",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "黄连",
+    "max_dosage": 10,
+    "min_dosage": 2,
+    "category": "清热药·清热燥湿",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "黄柏",
+    "max_dosage": 12,
+    "min_dosage": 3,
+    "category": "清热药·清热燥湿",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "龙胆",
+    "max_dosage": 6,
+    "min_dosage": 3,
+    "category": "清热药·清热燥湿",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "苦参",
+    "max_dosage": 15,
+    "min_dosage": 5,
+    "category": "清热药·清热燥湿",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "金银花",
+    "max_dosage": 20,
+    "min_dosage": 6,
+    "category": "清热药·清热解毒",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "连翘",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "清热药·清热解毒",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "蒲公英",
+    "max_dosage": 30,
+    "min_dosage": 10,
+    "category": "清热药·清热解毒",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "板蓝根",
+    "max_dosage": 15,
+    "min_dosage": 9,
+    "category": "清热药·清热解毒",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "山豆根",
+    "max_dosage": 6,
+    "min_dosage": 3,
+    "category": "清热药·清热解毒",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "白头翁",
+    "max_dosage": 15,
+    "min_dosage": 9,
+    "category": "清热药·清热解毒",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "生地黄",
+    "max_dosage": 30,
+    "min_dosage": 10,
+    "category": "清热药·清热凉血",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "玄参",
+    "max_dosage": 15,
+    "min_dosage": 9,
+    "category": "清热药·清热凉血",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "牡丹皮",
+    "max_dosage": 12,
+    "min_dosage": 6,
+    "category": "清热药·清热凉血",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "赤芍",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "清热药·清热凉血",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "青蒿",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "清热药·清虚热",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "地骨皮",
+    "max_dosage": 15,
+    "min_dosage": 9,
+    "category": "清热药·清虚热",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "大黄",
+    "max_dosage": 15,
+    "min_dosage": 3,
+    "category": "泻下药·攻下药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "芒硝",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "泻下药·攻下药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "甘遂",
+    "max_dosage": 1.5,
+    "min_dosage": 0.5,
+    "category": "泻下药·峻下逐水",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [
+      "甘草"
+    ],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "大戟",
+    "max_dosage": 3,
+    "min_dosage": 1.5,
+    "category": "泻下药·峻下逐水",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [
+      "甘草"
+    ],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "芫花",
+    "max_dosage": 3,
+    "min_dosage": 1.5,
+    "category": "泻下药·峻下逐水",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [
+      "甘草"
+    ],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "牵牛子",
+    "max_dosage": 6,
+    "min_dosage": 3,
+    "category": "泻下药·峻下逐水",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [
+      "巴豆"
+    ],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "巴豆",
+    "max_dosage": 0.1,
+    "min_dosage": 0.05,
+    "category": "泻下药·峻下逐水",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [
+      "牵牛子"
+    ],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "巴豆霜",
+    "max_dosage": 0.1,
+    "min_dosage": 0.05,
+    "category": "泻下药·峻下逐水",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "火麻仁",
+    "max_dosage": 15,
+    "min_dosage": 10,
+    "category": "泻下药·润下药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "独活",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "祛风湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "威灵仙",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "祛风湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "川乌",
+    "max_dosage": 3,
+    "min_dosage": 1.5,
+    "category": "祛风湿药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [
+      "姜半夏",
+      "法半夏",
+      "清半夏"
+    ],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "草乌",
+    "max_dosage": 3,
+    "min_dosage": 1.5,
+    "category": "祛风湿药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [
+      "姜半夏",
+      "法半夏",
+      "清半夏"
+    ],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "附子",
+    "max_dosage": 15,
+    "min_dosage": 3,
+    "category": "温里药",
+    "toxic": true,
+    "pregnancy_safe": false,
+    "forbidden_with": [
+      "半夏",
+      "贝母",
+      "姜半夏",
+      "法半夏",
+      "清半夏"
+    ],
+    "notes": "",
+    "toxicity_level": "有毒",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "干姜",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "温里药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "肉桂",
+    "max_dosage": 5,
+    "min_dosage": 1,
+    "category": "温里药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "吴茱萸",
+    "max_dosage": 5,
+    "min_dosage": 2,
+    "category": "温里药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "丁香",
+    "max_dosage": 3,
+    "min_dosage": 1,
+    "category": "温里药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "高良姜",
+    "max_dosage": 6,
+    "min_dosage": 3,
+    "category": "温里药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "小茴香",
+    "max_dosage": 6,
+    "min_dosage": 3,
+    "category": "温里药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "花椒",
+    "max_dosage": 6,
+    "min_dosage": 3,
+    "category": "温里药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "陈皮",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "青皮",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "枳实",
+    "max_dosage": 15,
+    "min_dosage": 3,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "枳壳",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "木香",
+    "max_dosage": 6,
+    "min_dosage": 3,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "沉香",
+    "max_dosage": 5,
+    "min_dosage": 1,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "川楝子",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "香附",
+    "max_dosage": 10,
+    "min_dosage": 6,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "郁金",
+    "max_dosage": 15,
+    "min_dosage": 3,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "薤白",
+    "max_dosage": 15,
+    "min_dosage": 5,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "山楂",
+    "max_dosage": 15,
+    "min_dosage": 9,
+    "category": "消食药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "神曲",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "消食药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "麦芽",
+    "max_dosage": 30,
+    "min_dosage": 10,
+    "category": "消食药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "莱菔子",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "消食药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "鸡内金",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "消食药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "三七",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "止血药·化瘀止血",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "蒲黄",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "止血药·化瘀止血",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "茜草",
+    "max_dosage": 10,
+    "min_dosage": 6,
+    "category": "止血药·化瘀止血",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "白及",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "止血药·收敛止血",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [
+      "附片"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "艾叶",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "止血药·温经止血",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "川芎",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "延胡索",
+    "max_dosage": 15,
+    "min_dosage": 3,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "丹参",
+    "max_dosage": 15,
+    "min_dosage": 10,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "红花",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "桃仁",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "益母草",
+    "max_dosage": 30,
+    "min_dosage": 9,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "牛膝",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "三棱",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "莪术",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "水蛭",
+    "max_dosage": 3,
+    "min_dosage": 1,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "五灵脂",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [
+      "人参"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "半夏",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "化痰药·温化寒痰",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [
+      "乌头",
+      "附子",
+      "附片"
+    ],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "天南星",
+    "max_dosage": 6,
+    "min_dosage": 3,
+    "category": "化痰药·温化寒痰",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "白附子",
+    "max_dosage": 6,
+    "min_dosage": 3,
+    "category": "化痰药·温化寒痰",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "旋覆花",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "化痰药·温化寒痰",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "川贝母",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "化痰药·清化热痰",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [
+      "附片"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "浙贝母",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "化痰药·清化热痰",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [
+      "附片"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "瓜蒌",
+    "max_dosage": 20,
+    "min_dosage": 9,
+    "category": "化痰药·清化热痰",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [
+      "附片"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "瓜蒌子",
+    "max_dosage": 15,
+    "min_dosage": 9,
+    "category": "化痰药·清化热痰",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "瓜蒌皮",
+    "max_dosage": 10,
+    "min_dosage": 6,
+    "category": "化痰药·清化热痰",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [
+      "附片"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "竹茹",
+    "max_dosage": 10,
+    "min_dosage": 6,
+    "category": "化痰药·清化热痰",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "桔梗",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "化痰药·清化热痰",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "前胡",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "化痰药·清化热痰",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "海藻",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "化痰药·清化热痰",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [
+      "甘草"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "苦杏仁",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "止咳平喘药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "紫苏子",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "止咳平喘药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "百部",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "止咳平喘药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "款冬花",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "止咳平喘药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "桑白皮",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "止咳平喘药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "酸枣仁",
+    "max_dosage": 20,
+    "min_dosage": 10,
+    "category": "安神药·养心安神",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "柏子仁",
+    "max_dosage": 15,
+    "min_dosage": 3,
+    "category": "安神药·养心安神",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "远志",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "安神药·养心安神",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "朱砂",
+    "max_dosage": 0.5,
+    "min_dosage": 0.1,
+    "category": "安神药·重镇安神",
+    "toxic": true,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "",
+    "toxicity_level": "有毒"
+  },
+  {
+    "name": "磁石",
+    "max_dosage": 30,
+    "min_dosage": 9,
+    "category": "安神药·重镇安神",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "龙骨",
+    "max_dosage": 30,
+    "min_dosage": 15,
+    "category": "安神药·重镇安神",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "牡蛎",
+    "max_dosage": 30,
+    "min_dosage": 9,
+    "category": "安神药·重镇安神",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "天麻",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "平肝息风药·息风止痉",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "钩藤",
+    "max_dosage": 15,
+    "min_dosage": 3,
+    "category": "平肝息风药·息风止痉",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "全蝎",
+    "max_dosage": 5,
+    "min_dosage": 3,
+    "category": "平肝息风药·息风止痉",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "蜈蚣",
+    "max_dosage": 3,
+    "min_dosage": 1,
+    "category": "平肝息风药·息风止痉",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "僵蚕",
+    "max_dosage": 10,
+    "min_dosage": 5,
+    "category": "平肝息风药·息风止痉",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "地龙",
+    "max_dosage": 15,
+    "min_dosage": 5,
+    "category": "平肝息风药·息风止痉",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "麝香",
+    "max_dosage": 0.1,
+    "min_dosage": 0.03,
+    "category": "开窍药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "冰片",
+    "max_dosage": 0.3,
+    "min_dosage": 0.1,
+    "category": "开窍药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "石菖蒲",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "开窍药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "人参",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "补虚药·补气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [
+      "五灵脂"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "西洋参",
+    "max_dosage": 6,
+    "min_dosage": 3,
+    "category": "补虚药·补气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "党参",
+    "max_dosage": 30,
+    "min_dosage": 9,
+    "category": "补虚药·补气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "黄芪",
+    "max_dosage": 30,
+    "min_dosage": 9,
+    "category": "补虚药·补气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "白术",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "补虚药·补气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "山药",
+    "max_dosage": 30,
+    "min_dosage": 15,
+    "category": "补虚药·补气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "甘草",
+    "max_dosage": 15,
+    "min_dosage": 2,
+    "category": "补虚药·补气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [
+      "大戟",
+      "海藻",
+      "甘遂",
+      "芫花"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "大枣",
+    "max_dosage": 30,
+    "min_dosage": 6,
+    "category": "补虚药·补气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "茯苓",
+    "max_dosage": 20,
+    "min_dosage": 10,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "薏苡仁",
+    "max_dosage": 30,
+    "min_dosage": 9,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "泽泻",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "车前子",
+    "max_dosage": 15,
+    "min_dosage": 9,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "茵陈",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "当归",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "补虚药·补血药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "pregnancy_status": "慎用"
+  },
+  {
+    "name": "熟地黄",
+    "max_dosage": 30,
+    "min_dosage": 9,
+    "category": "补虚药·补血药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "白芍",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "补虚药·补血药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "阿胶",
+    "max_dosage": 15,
+    "min_dosage": 5,
+    "category": "补虚药·补血药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "何首乌",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "补虚药·补血药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "北沙参",
+    "max_dosage": 15,
+    "min_dosage": 9,
+    "category": "补虚药·补阴药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "南沙参",
+    "max_dosage": 15,
+    "min_dosage": 9,
+    "category": "补虚药·补阴药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "麦冬",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "补虚药·补阴药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "天冬",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "补虚药·补阴药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "枸杞子",
+    "max_dosage": 12,
+    "min_dosage": 6,
+    "category": "补虚药·补阴药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "百合",
+    "max_dosage": 30,
+    "min_dosage": 6,
+    "category": "补虚药·补阴药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "鹿茸",
+    "max_dosage": 3,
+    "min_dosage": 1,
+    "category": "补虚药·补阳药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "淫羊藿",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "补虚药·补阳药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "杜仲",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "补虚药·补阳药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "续断",
+    "max_dosage": 15,
+    "min_dosage": 9,
+    "category": "补虚药·补阳药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "菟丝子",
+    "max_dosage": 15,
+    "min_dosage": 9,
+    "category": "补虚药·补阳药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "五味子",
+    "max_dosage": 6,
+    "min_dosage": 3,
+    "category": "收涩药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "山茱萸",
+    "max_dosage": 15,
+    "min_dosage": 6,
+    "category": "收涩药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "藜芦",
+    "max_dosage": 1,
+    "min_dosage": 0.3,
+    "category": "毒性药材",
+    "toxic": true,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "",
+    "toxicity_level": "有毒"
+  },
+  {
+    "name": "雄黄",
+    "max_dosage": 0.05,
+    "min_dosage": 0.01,
+    "category": "毒性药材",
+    "toxic": true,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "toxicity_level": "有毒",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "砒石",
+    "max_dosage": 0.002,
+    "min_dosage": 0.001,
+    "category": "毒性药材",
+    "toxic": true,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "toxicity_level": "有毒",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "轻粉",
+    "max_dosage": 0.1,
+    "min_dosage": 0.05,
+    "category": "毒性药材",
+    "toxic": true,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "toxicity_level": "有毒",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "马钱子",
+    "max_dosage": 0.6,
+    "min_dosage": 0.3,
+    "category": "毒性药材",
+    "toxic": true,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "toxicity_level": "有毒",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "斑蝥",
+    "max_dosage": 0.03,
+    "min_dosage": 0.01,
+    "category": "毒性药材",
+    "toxic": true,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "toxicity_level": "有毒",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "天雄",
+    "max_dosage": 3,
+    "min_dosage": 1,
+    "category": "毒性药材",
+    "toxic": true,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "",
+    "toxicity_level": "有毒",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "白蔹",
+    "max_dosage": 6,
+    "min_dosage": 3,
+    "category": "清热药·清热解毒",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [
+      "附片"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "赤石脂",
+    "max_dosage": 10,
+    "min_dosage": 9,
+    "category": "收涩药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "乌头",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "其他",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [
+      "半夏",
+      "贝母"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "虻虫",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "其他",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": ""
+  },
+  {
+    "name": "贝母",
+    "max_dosage": 10,
+    "min_dosage": 3,
+    "category": "其他",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [
+      "乌头",
+      "附子",
+      "附片"
+    ],
+    "notes": ""
+  },
+  {
+    "name": "清半夏",
+    "max_dosage": 9.0,
+    "min_dosage": 3.0,
+    "category": "化痰药·温化寒痰",
+    "toxic": true,
+    "pregnancy_safe": false,
+    "forbidden_with": [
+      "川乌",
+      "草乌",
+      "附子",
+      "附片"
+    ],
+    "notes": "炮制后毒性降低，久煎减毒，主要用于燥湿化痰、降逆止呕",
+    "toxicity_level": "有毒",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "槲寄生",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补阳药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "栀子",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "清热药·清热解毒",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "茯神",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "安神药·养心安神",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "川牛膝",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "砂仁",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "厚朴",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "首乌藤",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "苍术",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "祛风湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "附片",
+    "max_dosage": 3.0,
+    "min_dosage": 1.0,
+    "category": "毒性药材",
+    "toxic": true,
+    "pregnancy_safe": false,
+    "forbidden_with": [
+      "半夏",
+      "清半夏",
+      "法半夏",
+      "姜半夏",
+      "瓜蒌",
+      "瓜蒌皮",
+      "天花粉",
+      "贝母",
+      "川贝母",
+      "浙贝母",
+      "白蔹",
+      "白及"
+    ],
+    "notes": "炮制后毒性降低仍需谨慎；主回阳救逆、散寒止痛",
+    "toxicity_level": "有毒",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "烫水蛭",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "石决明",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "平肝息风药·息风止痉",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "合欢皮",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "安神药·养心安神",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "萸肉",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补阳药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "葶苈子",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "止咳平喘药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "夏枯草",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "清热药·清热解毒",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "龟甲",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补阴药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "太子参",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "黄精",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补阴药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "大腹皮",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "猪苓",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "红参",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "海风藤",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "木瓜",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "祛风湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "甘松",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "蔓荆子",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "路路通",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "冬瓜皮",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "龙眼肉",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "法半夏",
+    "max_dosage": 6.0,
+    "min_dosage": 3.0,
+    "category": "化痰药·温化寒痰",
+    "toxic": true,
+    "pregnancy_safe": false,
+    "forbidden_with": [
+      "川乌",
+      "草乌",
+      "附子",
+      "附片"
+    ],
+    "notes": "生半夏毒性大，炮制后毒性降低，需规范炮制和久煎",
+    "toxicity_level": "有毒",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "海螵蛸",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "收涩药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "姜半夏",
+    "max_dosage": 6.0,
+    "min_dosage": 3.0,
+    "category": "化痰药·温化寒痰",
+    "toxic": true,
+    "pregnancy_safe": false,
+    "forbidden_with": [
+      "川乌",
+      "草乌",
+      "附子",
+      "附片"
+    ],
+    "notes": "与生姜配伍炮制，可减毒，主治寒痰呕吐",
+    "toxicity_level": "有毒",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "茯苓皮",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "浙贝",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "化痰药·清化热痰",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "檀香",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "浮小麦",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "安神药·养心安神",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "石斛",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补阴药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "鸡血藤",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "珍珠母",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "平肝息风药·息风止痉",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "白扁豆",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "消食药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "佛手",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "紫石英",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "止血药·收敛止血",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "赭石",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "止血药·收敛止血",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "女贞子",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补阴药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "泽兰",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "玉竹",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补阴药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "鳖甲",
+    "max_dosage": 24.0,
+    "min_dosage": 9.0,
+    "category": "补虚药·补阴药",
+    "toxic": false,
+    "pregnancy_safe": false,
+    "forbidden_with": [],
+    "notes": "滋阴潜阳，软坚散结；孕妇忌用",
+    "pregnancy_status": "禁用"
+  },
+  {
+    "name": "淡竹叶",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "降香",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "决明子",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "清热药·清热泻火",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "补骨脂",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补阳药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "红景天",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "广藿香",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "淡豆豉",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "解表药·辛凉解表",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "六神曲",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "消食药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "莲子",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "佩兰",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "化痰药·清化热痰",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "瓦楞子",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "通草",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "王不留行",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "天花",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "虎杖",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "清热药·清热解毒",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "防己",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "祛风湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "仙鹤草",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "化橘红",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "滑石",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "利水渗湿药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "合欢花",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "安神药·养心安神",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "覆盆子",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补阳药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "地骷髅",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "活血化瘀药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "苁蓉",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补阳药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "巴戟天",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补阳药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "龟甲胶",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "补虚药·补阴药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "豆蔻",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "理气药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  },
+  {
+    "name": "射干",
+    "max_dosage": 12.0,
+    "min_dosage": 3.0,
+    "category": "止咳平喘药",
+    "toxic": false,
+    "pregnancy_safe": true,
+    "forbidden_with": [],
+    "notes": "None"
+  }
+]

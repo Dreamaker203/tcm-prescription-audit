@@ -1,0 +1,8 @@
+.uploadZone { border:2px dashed var(--card-border); border-radius:var(--radius-lg); padding:40px 24px; text-align:center; cursor:pointer; transition:var(--trans); }
+.uploadZone:hover, .uploadDrag { border-color:var(--pine); background:var(--pine-bg); }
+.batchTable { width:100%; border-collapse:collapse; }
+.batchTable th { text-align:left; padding:10px 12px; font-size:11px; letter-spacing:1px; color:var(--ink-light); text-transform:uppercase; border-bottom:2px solid var(--divider); background:var(--paper); font-weight:500; }
+.batchTable td { padding:10px 12px; border-bottom:1px solid var(--divider); font-size:12.5px; vertical-align:middle; }
+.batchTable tr:hover td { background:var(--paper); }
+.hasIssue td { background:rgba(192,57,43,.015); }
+.tdIdx { color:var(--ink-faint); font-family:var(--font-mono); font-size:11px; }

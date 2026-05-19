@@ -1,0 +1,59 @@
+/* ════════════════════════════════
+   DESIGN TOKENS — 宣纸墨绿体系
+════════════════════════════════ */
+:root {
+  /* 宣纸色系 */
+  --paper:        #f7f3ec;
+  --paper-warm:   #f0e9dc;
+  --paper-deep:   #e8dece;
+  --ink:          #2a1f14;
+  --ink-mid:      #4a3728;
+  --ink-light:    #7a6552;
+  --ink-faint:    #b8a898;
+
+  /* 深墨绿 sidebar */
+  --sidebar:      #1a2b22;
+  --sidebar-mid:  #243b2e;
+  --sidebar-lit:  #2e4d3a;
+  --sidebar-text: #c8d8c0;
+  --sidebar-faint:#607860;
+  --sidebar-acc:  #5daa78;
+
+  /* 朱砂 / 琥珀 / 松绿 / 青金 */
+  --cinnabar:     #c0392b;
+  --cinnabar-bg:  #fdf1f0;
+  --cinnabar-bd:  #e8b4b0;
+  --amber:        #b7600a;
+  --amber-bg:     #fdf6ee;
+  --amber-bd:     #e8c898;
+  --pine:         #2d7a4f;
+  --pine-bg:      #eef7f2;
+  --pine-bd:      #a8d8bc;
+  --sapphire:     #1a5f8a;
+  --sapphire-bg:  #eef4fa;
+  --sapphire-bd:  #a8c8e0;
+
+  /* 白卡纸 */
+  --card:         #ffffff;
+  --card-border:  #e0d5c5;
+  --divider:      #ece5d8;
+
+  /* 布局 */
+  --sidebar-w:    220px;
+  --header-h:     52px;
+  --radius:       6px;
+  --radius-lg:    10px;
+
+  /* 阴影 */
+  --shadow-sm: 0 1px 3px rgba(42,31,20,.08);
+  --shadow-md: 0 4px 16px rgba(42,31,20,.10);
+  --shadow-lg: 0 8px 32px rgba(42,31,20,.14);
+
+  /* 过渡 */
+  --trans: all .2s cubic-bezier(.4,0,.2,1);
+
+  /* 字体 */
+  --font-serif: 'Noto Serif SC', 'STSong', 'SimSun', serif;
+  --font-sans:  'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-mono:  'JetBrains Mono', 'Cascadia Code', monospace;
+}

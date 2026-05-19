@@ -1,0 +1,1155 @@
+{
+  "total_runs": 8400,
+  "stats": {
+    "1": {
+      "node_id": 1,
+      "rule_name": "十八反_甘草反甘遂",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 2359,
+      "fire_count": 2,
+      "total_runs_snapshot": 6377
+    },
+    "3": {
+      "node_id": 3,
+      "rule_name": "跨处方_十八反_甘草反甘遂",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "5": {
+      "node_id": 5,
+      "rule_name": "十八反_甘草反大戟",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 2357,
+      "fire_count": 5,
+      "total_runs_snapshot": 7690
+    },
+    "7": {
+      "node_id": 7,
+      "rule_name": "跨处方_十八反_甘草反大戟",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "9": {
+      "node_id": 9,
+      "rule_name": "十八反_甘草反芫花",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 2323,
+      "fire_count": 2,
+      "total_runs_snapshot": 7766
+    },
+    "11": {
+      "node_id": 11,
+      "rule_name": "跨处方_十八反_甘草反芫花",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "13": {
+      "node_id": 13,
+      "rule_name": "十八反_甘草反海藻",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 2328,
+      "fire_count": 5,
+      "total_runs_snapshot": 7774
+    },
+    "15": {
+      "node_id": 15,
+      "rule_name": "跨处方_十八反_甘草反海藻",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "17": {
+      "node_id": 17,
+      "rule_name": "十八反_乌头反贝母",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 28,
+      "fire_count": 4,
+      "total_runs_snapshot": 7752
+    },
+    "19": {
+      "node_id": 19,
+      "rule_name": "跨处方_十八反_乌头反贝母",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "21": {
+      "node_id": 21,
+      "rule_name": "十八反_乌头反白蔹",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 24,
+      "fire_count": 2,
+      "total_runs_snapshot": 6379
+    },
+    "23": {
+      "node_id": 23,
+      "rule_name": "跨处方_十八反_乌头反白蔹",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "25": {
+      "node_id": 25,
+      "rule_name": "十八反_乌头反白及",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 271,
+      "fire_count": 2,
+      "total_runs_snapshot": 7777
+    },
+    "27": {
+      "node_id": 27,
+      "rule_name": "跨处方_十八反_乌头反白及",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "29": {
+      "node_id": 29,
+      "rule_name": "十八反_乌头反半夏",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 24,
+      "fire_count": 1,
+      "total_runs_snapshot": 5330
+    },
+    "31": {
+      "node_id": 31,
+      "rule_name": "跨处方_十八反_乌头反半夏",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "33": {
+      "node_id": 33,
+      "rule_name": "十八反_乌头反天花粉",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 30,
+      "fire_count": 3,
+      "total_runs_snapshot": 6269
+    },
+    "35": {
+      "node_id": 35,
+      "rule_name": "跨处方_十八反_乌头反天花粉",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "37": {
+      "node_id": 37,
+      "rule_name": "十八反_乌头反瓜蒌",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 497,
+      "fire_count": 2,
+      "total_runs_snapshot": 7689
+    },
+    "39": {
+      "node_id": 39,
+      "rule_name": "跨处方_十八反_乌头反瓜蒌",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "41": {
+      "node_id": 41,
+      "rule_name": "十八反_附子反贝母",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 230,
+      "fire_count": 4,
+      "total_runs_snapshot": 7779
+    },
+    "43": {
+      "node_id": 43,
+      "rule_name": "跨处方_十八反_附子反贝母",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "45": {
+      "node_id": 45,
+      "rule_name": "十八反_附子反白蔹",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 220,
+      "fire_count": 8,
+      "total_runs_snapshot": 7748
+    },
+    "47": {
+      "node_id": 47,
+      "rule_name": "跨处方_十八反_附子反白蔹",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "49": {
+      "node_id": 49,
+      "rule_name": "十八反_附子反白及",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 474,
+      "fire_count": 1,
+      "total_runs_snapshot": 5285
+    },
+    "51": {
+      "node_id": 51,
+      "rule_name": "跨处方_十八反_附子反白及",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "53": {
+      "node_id": 53,
+      "rule_name": "十八反_附子反半夏",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 221,
+      "fire_count": 3,
+      "total_runs_snapshot": 6289
+    },
+    "55": {
+      "node_id": 55,
+      "rule_name": "跨处方_十八反_附子反半夏",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "57": {
+      "node_id": 57,
+      "rule_name": "十八反_附子反天花粉",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 226,
+      "fire_count": 3,
+      "total_runs_snapshot": 7776
+    },
+    "59": {
+      "node_id": 59,
+      "rule_name": "跨处方_十八反_附子反天花粉",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "61": {
+      "node_id": 61,
+      "rule_name": "十八反_附子反瓜蒌",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 700,
+      "fire_count": 1,
+      "total_runs_snapshot": 6260
+    },
+    "63": {
+      "node_id": 63,
+      "rule_name": "跨处方_十八反_附子反瓜蒌",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "65": {
+      "node_id": 65,
+      "rule_name": "十八反_附子反瓜蒌子",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 457,
+      "fire_count": 49,
+      "total_runs_snapshot": 8173
+    },
+    "67": {
+      "node_id": 67,
+      "rule_name": "跨处方_十八反_附子反瓜蒌子",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "69": {
+      "node_id": 69,
+      "rule_name": "十八反_附子反瓜蒌皮",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 237,
+      "fire_count": 1,
+      "total_runs_snapshot": 7759
+    },
+    "71": {
+      "node_id": 71,
+      "rule_name": "跨处方_十八反_附子反瓜蒌皮",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "73": {
+      "node_id": 73,
+      "rule_name": "十八反_附子反川贝母",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 258,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "75": {
+      "node_id": 75,
+      "rule_name": "跨处方_十八反_附子反川贝母",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "77": {
+      "node_id": 77,
+      "rule_name": "十八反_附子反浙贝母",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 232,
+      "fire_count": 2,
+      "total_runs_snapshot": 7711
+    },
+    "79": {
+      "node_id": 79,
+      "rule_name": "跨处方_十八反_附子反浙贝母",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "81": {
+      "node_id": 81,
+      "rule_name": "十八反_川乌反贝母",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 227,
+      "fire_count": 3,
+      "total_runs_snapshot": 7770
+    },
+    "83": {
+      "node_id": 83,
+      "rule_name": "跨处方_十八反_川乌反贝母",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "85": {
+      "node_id": 85,
+      "rule_name": "十八反_川乌反半夏",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 217,
+      "fire_count": 3,
+      "total_runs_snapshot": 7797
+    },
+    "87": {
+      "node_id": 87,
+      "rule_name": "跨处方_十八反_川乌反半夏",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "89": {
+      "node_id": 89,
+      "rule_name": "十八反_川乌反瓜蒌",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 692,
+      "fire_count": 5,
+      "total_runs_snapshot": 7769
+    },
+    "91": {
+      "node_id": 91,
+      "rule_name": "跨处方_十八反_川乌反瓜蒌",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "93": {
+      "node_id": 93,
+      "rule_name": "十八反_川乌反川贝母",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 252,
+      "fire_count": 2,
+      "total_runs_snapshot": 7734
+    },
+    "95": {
+      "node_id": 95,
+      "rule_name": "跨处方_十八反_川乌反川贝母",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "97": {
+      "node_id": 97,
+      "rule_name": "十八反_川乌反浙贝母",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 228,
+      "fire_count": 2,
+      "total_runs_snapshot": 6210
+    },
+    "99": {
+      "node_id": 99,
+      "rule_name": "跨处方_十八反_川乌反浙贝母",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "101": {
+      "node_id": 101,
+      "rule_name": "十八反_草乌反贝母",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 198,
+      "fire_count": 5,
+      "total_runs_snapshot": 7611
+    },
+    "103": {
+      "node_id": 103,
+      "rule_name": "跨处方_十八反_草乌反贝母",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "105": {
+      "node_id": 105,
+      "rule_name": "十八反_草乌反半夏",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 193,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "107": {
+      "node_id": 107,
+      "rule_name": "跨处方_十八反_草乌反半夏",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "109": {
+      "node_id": 109,
+      "rule_name": "十八反_草乌反瓜蒌",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 669,
+      "fire_count": 1,
+      "total_runs_snapshot": 7642
+    },
+    "111": {
+      "node_id": 111,
+      "rule_name": "跨处方_十八反_草乌反瓜蒌",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "113": {
+      "node_id": 113,
+      "rule_name": "十八反_草乌反川贝母",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 226,
+      "fire_count": 1,
+      "total_runs_snapshot": 5341
+    },
+    "115": {
+      "node_id": 115,
+      "rule_name": "跨处方_十八反_草乌反川贝母",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "117": {
+      "node_id": 117,
+      "rule_name": "十八反_草乌反浙贝母",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 200,
+      "fire_count": 3,
+      "total_runs_snapshot": 7784
+    },
+    "119": {
+      "node_id": 119,
+      "rule_name": "跨处方_十八反_草乌反浙贝母",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "121": {
+      "node_id": 121,
+      "rule_name": "十八反_藜芦反人参",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 923,
+      "fire_count": 3,
+      "total_runs_snapshot": 6393
+    },
+    "123": {
+      "node_id": 123,
+      "rule_name": "跨处方_十八反_藜芦反人参",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "125": {
+      "node_id": 125,
+      "rule_name": "十八反_藜芦反西洋参",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 588,
+      "fire_count": 68,
+      "total_runs_snapshot": 7788
+    },
+    "127": {
+      "node_id": 127,
+      "rule_name": "跨处方_十八反_藜芦反西洋参",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "129": {
+      "node_id": 129,
+      "rule_name": "十八反_藜芦反党参",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 1853,
+      "fire_count": 67,
+      "total_runs_snapshot": 7760
+    },
+    "131": {
+      "node_id": 131,
+      "rule_name": "跨处方_十八反_藜芦反党参",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "133": {
+      "node_id": 133,
+      "rule_name": "十八反_藜芦反南沙参",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 538,
+      "fire_count": 65,
+      "total_runs_snapshot": 7798
+    },
+    "135": {
+      "node_id": 135,
+      "rule_name": "跨处方_十八反_藜芦反南沙参",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "137": {
+      "node_id": 137,
+      "rule_name": "十八反_藜芦反北沙参",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 643,
+      "fire_count": 39,
+      "total_runs_snapshot": 7799
+    },
+    "139": {
+      "node_id": 139,
+      "rule_name": "跨处方_十八反_藜芦反北沙参",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "141": {
+      "node_id": 141,
+      "rule_name": "十八反_藜芦反丹参",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 2088,
+      "fire_count": 5,
+      "total_runs_snapshot": 7762
+    },
+    "143": {
+      "node_id": 143,
+      "rule_name": "跨处方_十八反_藜芦反丹参",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "145": {
+      "node_id": 145,
+      "rule_name": "十八反_藜芦反玄参",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 1109,
+      "fire_count": 62,
+      "total_runs_snapshot": 7791
+    },
+    "147": {
+      "node_id": 147,
+      "rule_name": "跨处方_十八反_藜芦反玄参",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "149": {
+      "node_id": 149,
+      "rule_name": "十八反_藜芦反苦参",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 617,
+      "fire_count": 51,
+      "total_runs_snapshot": 7791
+    },
+    "151": {
+      "node_id": 151,
+      "rule_name": "跨处方_十八反_藜芦反苦参",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "153": {
+      "node_id": 153,
+      "rule_name": "十八反_藜芦反细辛",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 658,
+      "fire_count": 2,
+      "total_runs_snapshot": 7691
+    },
+    "155": {
+      "node_id": 155,
+      "rule_name": "跨处方_十八反_藜芦反细辛",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "157": {
+      "node_id": 157,
+      "rule_name": "十八反_藜芦反白芍",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 2109,
+      "fire_count": 64,
+      "total_runs_snapshot": 7795
+    },
+    "159": {
+      "node_id": 159,
+      "rule_name": "跨处方_十八反_藜芦反白芍",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "161": {
+      "node_id": 161,
+      "rule_name": "十八反_藜芦反赤芍",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 80,
+      "activation_count": 1206,
+      "fire_count": 2,
+      "total_runs_snapshot": 7789
+    },
+    "163": {
+      "node_id": 163,
+      "rule_name": "跨处方_十八反_藜芦反赤芍",
+      "rule_type": "cross_prescription",
+      "severity": "high",
+      "priority": 82,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "165": {
+      "node_id": 165,
+      "rule_name": "十九畏_巴豆畏牵牛子",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 75,
+      "activation_count": 79,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "167": {
+      "node_id": 167,
+      "rule_name": "十九畏_丁香畏郁金",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 75,
+      "activation_count": 919,
+      "fire_count": 43,
+      "total_runs_snapshot": 7801
+    },
+    "169": {
+      "node_id": 169,
+      "rule_name": "十九畏_人参畏五灵脂",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 75,
+      "activation_count": 614,
+      "fire_count": 3,
+      "total_runs_snapshot": 7758
+    },
+    "171": {
+      "node_id": 171,
+      "rule_name": "十九畏_肉桂畏赤石脂",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 75,
+      "activation_count": 860,
+      "fire_count": 73,
+      "total_runs_snapshot": 8075
+    },
+    "173": {
+      "node_id": 173,
+      "rule_name": "十九畏_硫黄畏朴硝",
+      "rule_type": "forbidden_combination",
+      "severity": "high",
+      "priority": 75,
+      "activation_count": 0,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "175": {
+      "node_id": 175,
+      "rule_name": "妊娠禁用_绝对禁用药材",
+      "rule_type": "pregnancy_forbidden",
+      "severity": "critical",
+      "priority": 95,
+      "activation_count": 2569,
+      "fire_count": 396,
+      "total_runs_snapshot": 7998
+    },
+    "177": {
+      "node_id": 177,
+      "rule_name": "妊娠慎用_慎用药材",
+      "rule_type": "pregnancy_forbidden",
+      "severity": "high",
+      "priority": 85,
+      "activation_count": 5102,
+      "fire_count": 204,
+      "total_runs_snapshot": 7999
+    },
+    "179": {
+      "node_id": 179,
+      "rule_name": "超剂量审核_药典上限",
+      "rule_type": "over_dosage",
+      "severity": "medium",
+      "priority": 50,
+      "activation_count": 8004,
+      "fire_count": 427,
+      "total_runs_snapshot": 7599
+    },
+    "181": {
+      "node_id": 181,
+      "rule_name": "毒性药材_附子超量",
+      "rule_type": "toxic_herb",
+      "severity": "critical",
+      "priority": 100,
+      "activation_count": 219,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "183": {
+      "node_id": 183,
+      "rule_name": "毒性药材_川乌超量",
+      "rule_type": "toxic_herb",
+      "severity": "critical",
+      "priority": 100,
+      "activation_count": 214,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "185": {
+      "node_id": 185,
+      "rule_name": "毒性药材_草乌超量",
+      "rule_type": "toxic_herb",
+      "severity": "critical",
+      "priority": 100,
+      "activation_count": 186,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "187": {
+      "node_id": 187,
+      "rule_name": "毒性药材_朱砂超量",
+      "rule_type": "toxic_herb",
+      "severity": "critical",
+      "priority": 100,
+      "activation_count": 144,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "189": {
+      "node_id": 189,
+      "rule_name": "毒性药材_雄黄超量",
+      "rule_type": "toxic_herb",
+      "severity": "critical",
+      "priority": 100,
+      "activation_count": 95,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "191": {
+      "node_id": 191,
+      "rule_name": "毒性药材_砒石超量",
+      "rule_type": "toxic_herb",
+      "severity": "critical",
+      "priority": 100,
+      "activation_count": 198,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "193": {
+      "node_id": 193,
+      "rule_name": "毒性药材_马钱子超量",
+      "rule_type": "toxic_herb",
+      "severity": "critical",
+      "priority": 100,
+      "activation_count": 83,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "195": {
+      "node_id": 195,
+      "rule_name": "毒性药材_斑蝥超量",
+      "rule_type": "toxic_herb",
+      "severity": "critical",
+      "priority": 100,
+      "activation_count": 49,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "197": {
+      "node_id": 197,
+      "rule_name": "毒性药材_半夏超量",
+      "rule_type": "toxic_herb",
+      "severity": "high",
+      "priority": 90,
+      "activation_count": 8,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "199": {
+      "node_id": 199,
+      "rule_name": "毒性药材_天南星超量",
+      "rule_type": "toxic_herb",
+      "severity": "high",
+      "priority": 90,
+      "activation_count": 6,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "201": {
+      "node_id": 201,
+      "rule_name": "毒性药材_细辛超量",
+      "rule_type": "toxic_herb",
+      "severity": "high",
+      "priority": 90,
+      "activation_count": 346,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "203": {
+      "node_id": 203,
+      "rule_name": "毒性药材_全蝎超量",
+      "rule_type": "toxic_herb",
+      "severity": "high",
+      "priority": 90,
+      "activation_count": 55,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "205": {
+      "node_id": 205,
+      "rule_name": "毒性药材_蜈蚣超量",
+      "rule_type": "toxic_herb",
+      "severity": "high",
+      "priority": 90,
+      "activation_count": 22,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "207": {
+      "node_id": 207,
+      "rule_name": "毒性药材_甘遂超量",
+      "rule_type": "toxic_herb",
+      "severity": "critical",
+      "priority": 100,
+      "activation_count": 49,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "209": {
+      "node_id": 209,
+      "rule_name": "毒性药材_大戟超量",
+      "rule_type": "toxic_herb",
+      "severity": "critical",
+      "priority": 100,
+      "activation_count": 48,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "211": {
+      "node_id": 211,
+      "rule_name": "毒性药材_芫花超量",
+      "rule_type": "toxic_herb",
+      "severity": "critical",
+      "priority": 100,
+      "activation_count": 12,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "213": {
+      "node_id": 213,
+      "rule_name": "毒性药材_巴豆超量",
+      "rule_type": "toxic_herb",
+      "severity": "critical",
+      "priority": 100,
+      "activation_count": 74,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "215": {
+      "node_id": 215,
+      "rule_name": "毒性药材_苍耳子超量",
+      "rule_type": "toxic_herb",
+      "severity": "high",
+      "priority": 90,
+      "activation_count": 120,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "217": {
+      "node_id": 217,
+      "rule_name": "毒性药材_山豆根超量",
+      "rule_type": "toxic_herb",
+      "severity": "high",
+      "priority": 90,
+      "activation_count": 1,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "219": {
+      "node_id": 219,
+      "rule_name": "毒性药材_牵牛子超量",
+      "rule_type": "toxic_herb",
+      "severity": "high",
+      "priority": 90,
+      "activation_count": 9,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "221": {
+      "node_id": 221,
+      "rule_name": "毒性药材_白附子超量",
+      "rule_type": "toxic_herb",
+      "severity": "high",
+      "priority": 90,
+      "activation_count": 15,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "223": {
+      "node_id": 223,
+      "rule_name": "毒性药材_天雄超量",
+      "rule_type": "toxic_herb",
+      "severity": "critical",
+      "priority": 100,
+      "activation_count": 168,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "225": {
+      "node_id": 225,
+      "rule_name": "毒性药材_吴茱萸超量",
+      "rule_type": "toxic_herb",
+      "severity": "medium",
+      "priority": 90,
+      "activation_count": 81,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "227": {
+      "node_id": 227,
+      "rule_name": "毒性药材_苦杏仁超量",
+      "rule_type": "toxic_herb",
+      "severity": "high",
+      "priority": 90,
+      "activation_count": 312,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    },
+    "229": {
+      "node_id": 229,
+      "rule_name": "毒性药材_轻粉超量",
+      "rule_type": "toxic_herb",
+      "severity": "critical",
+      "priority": 100,
+      "activation_count": 110,
+      "fire_count": 0,
+      "total_runs_snapshot": 0
+    }
+  }
+}

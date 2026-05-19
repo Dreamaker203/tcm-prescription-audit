@@ -1,0 +1,76 @@
+/* ── Grid ── */
+.auditGrid { display:grid; grid-template-columns:460px 1fr; gap:20px; align-items:start; }
+
+/* ── Patient row ── */
+.patientGrid { display:grid; grid-template-columns:1fr 72px 92px 92px; gap:10px; }
+
+/* ── Herb table ── */
+.herbTable { width:100%; border-collapse:collapse; }
+.herbTable th { text-align:left; padding:8px 10px; font-size:11px; letter-spacing:1px; color:var(--ink-light); text-transform:uppercase; border-bottom:1px solid var(--divider); background:var(--paper); font-weight:500; }
+.herbTable td { padding:4px 6px; border-bottom:1px solid var(--divider); vertical-align:middle; }
+.herbTable tr:last-child td { border-bottom:none; }
+.herbTable tr:hover td { background:var(--paper); }
+.rowIdx { color:var(--ink-faint); text-align:center; font-size:11px; font-family:var(--font-mono); }
+.herbInput { height:30px; width:100%; background:transparent; border:1px solid transparent; border-radius:4px; padding:0 7px; font-size:13px; font-family:var(--font-sans); color:var(--ink); outline:none; transition:var(--trans); }
+.herbInput:focus { background:var(--paper); border-color:var(--pine); }
+.herbInput::placeholder { color:var(--ink-faint); font-size:12px; }
+.herbInput.right { text-align:right; }
+.delBtn { width:26px; height:26px; background:transparent; border:1px solid transparent; border-radius:4px; cursor:pointer; color:var(--ink-faint); font-size:16px; display:flex; align-items:center; justify-content:center; transition:var(--trans); }
+.delBtn:hover { border-color:var(--cinnabar-bd); color:var(--cinnabar); background:var(--cinnabar-bg); }
+
+/* ── Presets ── */
+.presetChips { display:flex; flex-wrap:wrap; gap:6px; }
+.presetChip { padding:5px 13px; background:var(--paper-warm); border:1px solid var(--paper-deep); border-radius:20px; font-size:12px; color:var(--ink-mid); cursor:pointer; transition:var(--trans); font-family:var(--font-sans); }
+.presetChip:hover { background:var(--sidebar); color:#e8f0e0; border-color:var(--sidebar); }
+
+/* ── Result ── */
+.resultLoading { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:60px 24px; color:var(--ink-faint); font-size:13px; }
+.loadingSpinner { width:32px; height:32px; border:3px solid var(--paper-deep); border-top-color:var(--pine); border-radius:50%; animation:spin .7s linear infinite; }
+@keyframes spin { to { transform:rotate(360deg); } }
+
+.resultWrap { display:flex; flex-direction:column; }
+.statusBar { display:flex; align-items:center; gap:12px; padding:14px 20px; border-radius:var(--radius-lg) var(--radius-lg) 0 0; border-bottom:1px solid var(--divider); }
+.statusOk   { background:var(--pine-bg); }
+.statusWarn { background:var(--amber-bg); }
+.statusCrit { background:var(--cinnabar-bg); }
+.statusIcon { font-size:22px; }
+.statusTitle { font-family:var(--font-serif); font-size:15px; font-weight:600; }
+.statusTitle.statusOk   { color:var(--pine); }
+.statusTitle.statusWarn { color:var(--amber); }
+.statusTitle.statusCrit { color:var(--cinnabar); }
+.statusSub  { font-size:11px; color:var(--ink-faint); margin-top:1px; }
+.statusMeta { margin-left:auto; font-size:11px; color:var(--ink-faint); font-family:var(--font-mono); }
+
+.issueList  { padding:12px 14px; display:flex; flex-direction:column; gap:8px; }
+.passRow    { color:var(--pine); display:flex; align-items:center; gap:7px; padding:8px 0; font-size:13px; }
+
+/* ── Issue card ── */
+.issueCard { border:1px solid var(--card-border); border-radius:var(--radius); overflow:hidden; transition:var(--trans); background:var(--card); }
+.issueCardCrit .issueHeader { border-left:3px solid var(--cinnabar); }
+.issueCardHigh .issueHeader { border-left:3px solid var(--amber); }
+.issueCardMed  .issueHeader { border-left:3px solid var(--sapphire); }
+.issueHeader { display:flex; align-items:center; gap:9px; padding:9px 13px; cursor:pointer; transition:var(--trans); }
+.issueHeader:hover { background:var(--paper); }
+.issueTitle { flex:1; font-size:13px; font-weight:500; }
+.issueChevron { color:var(--ink-faint); transition:transform .2s; font-size:11px; }
+.chevronOpen  { transform:rotate(180deg); }
+.issueDetail  { padding:11px 13px 13px; background:var(--paper); border-top:1px solid var(--divider); display:flex; flex-direction:column; gap:5px; }
+.detailRow    { display:flex; gap:5px; font-size:12.5px; line-height:1.7; }
+.detailLabel  { color:var(--ink-light); font-weight:500; flex-shrink:0; }
+
+/* ── Trace ── */
+.tracePanel       { border-top:1px solid var(--divider); }
+.tracePanelHeader { display:flex; align-items:center; gap:8px; padding:11px 14px; cursor:pointer; font-size:13px; color:var(--ink-mid); transition:var(--trans); }
+.tracePanelHeader:hover { background:var(--paper); }
+.traceList   { padding:10px 14px; display:flex; flex-direction:column; gap:4px; max-height:320px; overflow-y:auto; }
+.traceNode   { display:flex; align-items:flex-start; gap:8px; padding:6px 10px; border-radius:var(--radius); font-size:12px; color:var(--ink-mid); animation:fadeSlide .25s ease both; }
+.traceNode_input   { background:rgba(45,122,79,.06); }
+.traceNode_alpha   { background:rgba(26,95,138,.06); }
+.traceNode_alphaf  { background:rgba(55,65,81,.1); opacity:.65; }
+.traceNode_terminal{ background:rgba(183,96,10,.06); border-left:2px solid var(--amber); }
+.traceNode_cross   { background:rgba(244,63,94,.05); }
+.traceNode_crossf  { background:rgba(55,65,81,.1); opacity:.65; }
+.traceNode_crossT  { background:rgba(244,63,94,.08); border-left:2px solid #f43f5e; }
+.traceReason { color:var(--ink-faint); font-size:11px; margin-top:2px; font-family:var(--font-mono); }
+.traceStep   { font-family:var(--font-mono); font-size:10px; color:var(--ink-faint); flex-shrink:0; }
+@keyframes fadeSlide { from{opacity:0;transform:translateY(-4px)} to{opacity:1;transform:none} }

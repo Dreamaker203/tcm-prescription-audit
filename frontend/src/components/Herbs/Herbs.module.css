@@ -1,0 +1,14 @@
+.searchInput { height:34px; padding:0 10px 0 32px; background:var(--card); border:1px solid var(--card-border); border-radius:var(--radius); font-size:13px; font-family:var(--font-sans); color:var(--ink); outline:none; transition:var(--trans); width:100%; }
+.searchInput:focus { border-color:var(--pine); box-shadow:0 0 0 2px rgba(45,122,79,.1); }
+.filterSelect { height:34px; background:var(--card); border:1px solid var(--card-border); border-radius:var(--radius); padding:0 28px 0 10px; font-size:13px; font-family:var(--font-sans); color:var(--ink); outline:none; transition:var(--trans); width:140px; appearance:none; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%237a6552'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 10px center; }
+.filterSelect:focus { border-color:var(--pine); }
+
+.herbGrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:13px; }
+.herbCard { background:var(--card); border:1px solid var(--card-border); border-radius:var(--radius-lg); padding:16px; cursor:pointer; transition:var(--trans); box-shadow:var(--shadow-sm); }
+.herbCard:hover { box-shadow:var(--shadow-md); border-color:var(--pine-bd); transform:translateY(-1px); }
+.herbName    { font-family:var(--font-serif); font-size:20px; font-weight:600; color:var(--ink); margin-bottom:2px; }
+.herbPinyin  { font-size:11px; color:var(--ink-faint); margin-bottom:9px; font-family:var(--font-mono); }
+.herbMeta    { display:flex; flex-wrap:wrap; gap:5px; margin-bottom:8px; }
+.herbEffects { font-size:11px; color:var(--ink-faint); line-height:1.6; }
+.dosageBadge { font-family:var(--font-mono); font-size:11px; color:var(--pine); background:var(--pine-bg); padding:2px 7px; border-radius:3px; border:1px solid var(--pine-bd); }
+.toxicBadge  { font-size:11px; color:var(--cinnabar); background:var(--cinnabar-bg); padding:2px 7px; border-radius:3px; border:1px solid var(--cinnabar-bd); }
